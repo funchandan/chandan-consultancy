@@ -1,1 +1,4 @@
 *.DS_Store
+
+# Vapi public key + assistant id (never commit)
+assets/_mira-config.js
