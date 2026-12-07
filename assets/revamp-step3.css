@@ -905,6 +905,54 @@ body.share-page .revamp-thread li {
   border-left-color: #e2c878;
 }
 
+/* Fail-safe contrast. Beats `body.home-page main h2` and `p { color: var(--color-text-body) }`,
+   both of which are dark-theme-light ink (#171a1f / #263246) and disappear on #08090d.
+   Opacity stays 1 even if a scrub tween does not finish. */
+body.home-page--product #try-it h2,
+body.home-page--product #try-it .revamp-lede,
+body.home-page--product #try-it .revamp-transcript li,
+body.home-page--product #knowledge-bank h2,
+body.home-page--product #knowledge-bank p,
+body.home-page--product #knowledge-bank li,
+body.home-page--product #impact h2,
+body.home-page--product #impact h3,
+body.home-page--product #impact p,
+body.home-page--product #builders-bench h2,
+body.home-page--product #builders-bench h3,
+body.home-page--product #builders-bench p,
+body.home-page--product #connect h2,
+body.home-page--product #connect p {
+  color: #f5f7fb !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #f5f7fb;
+}
+
+body.home-page--product .revamp-kicker {
+  color: #d5d8e2 !important;
+  opacity: 1 !important;
+}
+
+body.home-page--product .revamp-q,
+body.home-page--product .revamp-choice,
+body.home-page--product .revamp-kb__detail,
+body.home-page--product .revamp-dock__card,
+body.home-page--product .revamp-library__card,
+body.home-page--product .revamp-answer {
+  background: rgba(14, 18, 32, 0.94) !important;
+  color: #f5f7fb !important;
+  border-color: rgba(245, 247, 251, 0.22) !important;
+}
+
+body.home-page--product .revamp-q h3,
+body.home-page--product .revamp-q p,
+body.home-page--product .revamp-q li,
+body.home-page--product .revamp-q summary,
+body.home-page--product .revamp-choice {
+  color: #f5f7fb !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #f5f7fb;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .revamp-fall li { animation: none; }
   .revamp-loader,

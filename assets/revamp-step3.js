@@ -44,16 +44,11 @@
   }
 
   function bootTranscript() {
-    var lines = document.querySelectorAll("[data-revamp-line]");
-    if (!lines.length || reduced || !window.gsap || !window.ScrollTrigger) return;
-    window.gsap.registerPlugin(window.ScrollTrigger);
-    lines.forEach(function (line) {
-      window.gsap.to(line, {
-        opacity: 1,
-        y: 0,
-        ease: "none",
-        scrollTrigger: { trigger: line, start: "top 85%", end: "top 55%", scrub: true },
-      });
+    /* Lines stay at full contrast. A scrubbed opacity tween could stick
+       below 1 on a fast mobile fling if ScrollTrigger never reached the end. */
+    document.querySelectorAll("[data-revamp-line]").forEach(function (line) {
+      line.style.opacity = "1";
+      line.style.removeProperty("transform");
     });
   }
 
@@ -176,7 +171,7 @@
   function bootImpact() {
     var section = document.querySelector("[data-revamp-impact]");
     if (!section || reduced || !window.gsap || !window.ScrollTrigger) return;
-    if (window.matchMedia("(max-width: 800px)").matches) return;
+    if (window.matchMedia("(max-width: 900px)").matches) return;
     window.gsap.registerPlugin(window.ScrollTrigger);
     var cards = section.querySelectorAll(".revamp-library__card");
     var caption = section.querySelector("[data-revamp-impact-caption]");
@@ -277,6 +272,7 @@
   function bootFooter() {
     var panel = document.querySelector(".revamp-reveal__panel");
     if (!panel || reduced || !window.gsap || !window.ScrollTrigger) return;
+    if (window.matchMedia("(max-width: 900px)").matches) return;
     window.gsap.registerPlugin(window.ScrollTrigger);
     window.gsap.from(panel, {
       y: 72,
