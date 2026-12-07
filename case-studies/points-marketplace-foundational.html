@@ -11,8 +11,11 @@
   <script src="../assets/case-study-scan.js" defer></script>
   <script src="../assets/case-study-card-gallery.js?v=6" defer></script>
   <script src="../assets/case-study-hero-ab.js" defer></script>
+  <link rel="stylesheet" href="../assets/revamp-step3.css?v=1" />
 </head>
-<body class="case-scan-page case-scan-page--boutique case-scan-page--points-marketplace-foundational case-scan-page--gallery">
+<body data-revamp-read class="case-scan-page case-scan-page--boutique case-scan-page--points-marketplace-foundational case-scan-page--gallery">
+  <div class="revamp-beatbar" data-revamp-beatbar>Case walkthrough</div>
+
   <a class="skip-to-content" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav shell" data-site-nav aria-label="Primary">
@@ -31,14 +34,14 @@
           </div>
           <div class="nav-links nav-links--dialog" data-nav-links-dialog>
             <a href="../about.html" data-nav-item="about">About</a>
-            <a class="nav-cta nav-cta--dialog" href="mailto:hello@example.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
+            <a class="nav-cta nav-cta--dialog" href="mailto:chandan004sharma@gmail.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
           </div>
         </div>
       </dialog>
       <div class="nav-links nav-links--desktop" data-nav-links>
         <a href="../about.html" data-nav-item="about">About</a>
       </div>
-      <a class="nav-cta" href="mailto:hello@example.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
+      <a class="nav-cta" href="mailto:chandan004sharma@gmail.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
     </nav>
   </header>
 
@@ -395,6 +398,14 @@
     </section>
 
     <div class="shell case-scan__body case-scan__body--after-gallery">
+    
+    <aside class="case-takeaway" aria-label="Takeaway tool">
+      <p class="revamp-kicker">Take this with you</p>
+      <h2>Earn-and-spend test</h2>
+      <p>One balance a learner can explain, before the shop scales.</p>
+      <p><a href="../index.html#kb-detail-earn">Open the tool</a></p>
+    </aside>
+
     <section class="case-scan-close case-scan-close--minimal" aria-label="Get in touch">
       <div class="framework-close__panel" role="group" aria-labelledby="case-close-heading">
         <h2 id="case-close-heading" class="framework-close__headline">
@@ -421,5 +432,7 @@
     </div>
   </footer>
 
+  <script src="../assets/revamp-step3.js?v=1" defer></script>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>

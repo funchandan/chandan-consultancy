@@ -1,3 +1,4 @@
+<!-- Internal note. Not linked from the public site. Excluded from the Vercel deploy. -->
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -40,7 +41,6 @@
               <a href="wireframe-with-excalidraw.html">Wireframe in Excalidraw</a>
               <a href="score-design-before-review.html">Score design before review</a>
               <a href="score-research-and-design-loop.html">Score R&amp;D loop</a>
-              <a class="active" href="toolkit-review-loop.html">Toolkit review loop</a>
             </div>
             <a href="../about.html" data-nav-item="about">About</a>
           </div>
@@ -61,7 +61,6 @@
               <li><a href="wireframe-with-excalidraw.html">Wireframe in Excalidraw</a></li>
               <li><a href="score-design-before-review.html">Score design before review</a></li>
               <li><a href="score-research-and-design-loop.html">Score R&amp;D loop</a></li>
-              <li><a class="active" href="toolkit-review-loop.html">Toolkit review loop</a></li>
             </ul>
           </div>
         </div>
@@ -148,7 +147,7 @@
                 <ol class="toolkit-checklist">
                   <li><code>walkthrough-registry.yaml</code>  -  canonical slugs only (this site: <code>toolkits/walkthrough-registry.yaml</code>)</li>
                   <li><code>_education-rubric.md</code> v3  -  five layers: 14 heuristics (all &ge; 8), UI sanity, research transmission, instruction design, plain language (this site: <code>toolkits/_education-rubric.md</code>)</li>
-                  <li>Reference walkthrough HTML  -  page structure template (this site: <code>setup-bmad.html</code>, <code>_walkthrough-template.html</code>)</li>
+                  <li>Reference walkthrough HTML  -  page structure template (this site: <code>setup-bmad.html</code>)</li>
                   <li>Scheduled review job (optional)  -  scores and patches on a cadence (this site: Hermes cron <code>toolkit-education-review</code> every 12h)</li>
                   <li><code>review-log.md</code>  -  verdict log (this site: <code>_progress/toolkit-education-review.md</code>)</li>
                 </ol>
@@ -190,7 +189,7 @@ cp artefacts/toolkit-review-loop/registry-snippet.yaml /tmp/snippet.yaml
               <li id="step-2">
                 <span class="toolkit-phase-grid__step-label">Step 2</span>
                 <strong>Author the page.</strong><span class="toolkit-method__meta">varies</span>
-                <p>Match a reference walkthrough page: hero with prereq, sticky TOC, start panel, compare, phased steps, artefact figure, download cards, pitfalls, attribution. Download <a href="_walkthrough-template.html">_walkthrough-template.html</a> or use any published page on your site as the shape.</p>
+                <p>Match a reference walkthrough page: hero with prereq, sticky TOC, start panel, compare, phased steps, artefact figure, download cards, pitfalls, attribution. Download <a href="setup-bmad.html">setup-bmad.html</a> or use any published page on your site as the shape.</p>
                 <span class="toolkit-phase-exit">Expected: HTML at <code>{your-walkthroughs-folder}/{slug}.html</code> with artefact files under <code>artefacts/{slug}/</code> (rename folders to match your site).</span>
                 <p class="toolkit-phase-fix"><strong>If it fails:</strong> Page looks like consulting copy  -  rewrite outcome and steps as self-serve education; remove booking CTAs.</p>
               </li>
@@ -272,7 +271,7 @@ cp artefacts/toolkit-review-loop/registry-snippet.yaml /tmp/snippet.yaml
               </li>
               <li>
                 <article class="toolkit-download-card">
-                  <a href="_walkthrough-template.html">_walkthrough-template.html</a>
+                  <a href="setup-bmad.html">setup-bmad.html</a>
                   <p>HTML skeleton for step 2; live reference is setup-bmad.html.</p>
                 </article>
               </li>
@@ -286,7 +285,7 @@ cp artefacts/toolkit-review-loop/registry-snippet.yaml /tmp/snippet.yaml
               <li><strong>Cron invents new toolkits.</strong> <span class="toolkit-pitfalls__step">Step 4</span>  -  Tighten prompt: only registry slugs; education over invention.</li>
               <li><strong>Published too early.</strong> <span class="toolkit-pitfalls__step">Step 1</span>  -  Keep <code>draft</code> until artefact folder and downloads exist.</li>
               <li><strong>BCG rubric confusion.</strong> <span class="toolkit-pitfalls__step">Step 3</span>  -  Use <code>_education-rubric.md</code> v3; BCG v1.1 is deprecated.</li>
-              <li><strong>Page missing walkthrough structure.</strong> <span class="toolkit-pitfalls__step">Step 2</span>  -  Compare against setup-bmad.html and _walkthrough-template.html; add sticky TOC and phased steps.</li>
+              <li><strong>Page missing walkthrough structure.</strong> <span class="toolkit-pitfalls__step">Step 2</span>  -  Compare against setup-bmad.html; add sticky TOC and phased steps.</li>
               <li><strong>Cron never runs.</strong> <span class="toolkit-pitfalls__step">Step 4</span>  -  Hermes optional; manual rubric pass still required before publish.</li>
             </ul>
           </section>
@@ -324,5 +323,6 @@ cp artefacts/toolkit-review-loop/registry-snippet.yaml /tmp/snippet.yaml
       <a href="mailto:chandan004sharma@gmail.com">chandan004sharma@gmail.com</a>
     </div>
   </footer>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>

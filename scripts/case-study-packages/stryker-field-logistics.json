@@ -7,7 +7,7 @@
     },
     "hero_ticker": {
       "inbox": "/Users/chandansharma/Documents/New project/assets/case-studies/stryker-field-logistics/hero-ticker",
-      "signoff": "Sally \u00b7 US UX \u00b7 hi-fi iPhone renders v1 \u00b7 portrait ticker pending spacing sign-off",
+      "signoff": "",
       "slides": [
         {
           "file": "beat-01-arrive.png",
@@ -63,6 +63,7 @@
       }
     ],
     "client_safe_name": "Stryker (medical devices)",
+    "platform": "iOS mobile · medical devices · field ops",
     "slug": "stryker-field-logistics",
     "scan_layout": "gallery",
     "study_type": "enterprise-regulated",

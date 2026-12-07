@@ -1,8 +1,8 @@
 # CV (HTML → PDF)
 
-Spec: `_bmad-output/planning-artifacts/cv-prd-v1.md` (**v1.1 shipped** — party critique §8.2 closed)  
-Canonical bullets: `_bmad-output/planning-artifacts/cv-canonical-bullets.md`  
-Evidence: `_bmad-output/planning-artifacts/cv-evidence-bank-v1.md`
+The public CV is the HHL Leipzig version in `cv-design.html` and `pdf/cv-design.pdf`. The phone number is omitted. `cv-pm.html` and `cv-uxhead.html` redirect there.
+
+Older variant notes below are historical.
 
 ## Files
 

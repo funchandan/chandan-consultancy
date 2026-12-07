@@ -9,7 +9,7 @@ I'm a senior product and UX leader with nine years shipping products across ente
 
 At WhiteHat Jr I built "Create with Math" from zero — prototype, value prop testing, beta, and full GTM — a product line that contributed to the company's $300M acquisition by BYJU'S. Post-acquisition, I ran an eight-person user insights org across eight countries; the math vertical reached 30% of business revenue under that setup.
 
-More recently I've been embedded with Stryker and HP through Birlasoft — shipping AI-assisted UX for robotic-surgery operations (Stryker) and field-service workflows (HP), leading a five-person delivery pod, and meeting 100% on-time CXO milestones. I pair qualitative research with SQL-driven analytics to diagnose problems, and I know how to hand off to engineering without things falling apart.
+More recently I've been embedded with Stryker and HP through Birlasoft — shipping AI-assisted UX for robotic-surgery operations (Stryker) and field-service workflows (HP), leading the experience workstream on a 15+ person Stryker team. I pair qualitative research with SQL-driven analytics to diagnose problems, and I know how to hand off to engineering without things falling apart.
 
 I take on 1–2 engagements at a time. I work best with teams building complex, high-stakes products — enterprise SaaS, healthtech, edtech — where the UX decisions actually matter. Fractional PM or UX lead, research programs, design system audits, or 0→1 product definition.
 

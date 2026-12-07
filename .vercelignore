@@ -4,9 +4,11 @@ _bmad/
 scripts/
 schemas/
 templates/
-cv/
 *.py
 *.pyc
 __pycache__/
 .git/
 agent-transcripts/
+
+toolkits/toolkit-review-loop.html
+toolkits/artefacts/toolkit-review-loop/

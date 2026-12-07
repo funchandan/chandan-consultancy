@@ -424,7 +424,7 @@ def _build_project_context_default(pkg: dict) -> dict:
                 "type": "item",
                 "icon": "platform",
                 "label": "platform",
-                "text": "K-8 web & mobile · math learning",
+                "text": meta.get("platform") or "K-8 web & mobile · math learning",
             },
             {
                 "type": "item",
@@ -709,7 +709,7 @@ def compose_copy_draft(pkg: dict, *, asset_prefix: str = "..") -> dict:
         "depth_cta": {"label": "Executive summary", "href": "#case-exec-collapse"},
         "secondary_cta": {
             "label": "Book a call",
-            "href": "mailto:hello@example.com?subject=Earn-and-spend%20UX%20research",
+            "href": "mailto:chandan004sharma@gmail.com?subject=Earn-and-spend%20UX%20research",
         },
     }
     )

@@ -4,7 +4,7 @@
       "id": "research",
       "pillLabel": "Research",
       "eyebrow": "Research",
-      "title": "Curate high-impact agent skills",
+      "title": "Pin the ten skills you will actually run",
       "meta": "skills-lock.yaml, npx skills, top 10 picks",
       "status": "guide",
       "steps": [
@@ -22,7 +22,7 @@
         "href": "toolkits/curate-agent-skills.html"
       },
       "expertSignals": {
-        "score": "19/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/toolkits-overview/card-skills.svg",
         "chips": ["skills-lock.json audited", "BMAD + Hermes sources pinned", "Top 10 — not skill roulette"]
       }
@@ -31,7 +31,7 @@
       "id": "clarify",
       "pillLabel": "Clarify",
       "eyebrow": "Clarify",
-      "title": "Set up BMAD in your repo",
+      "title": "Know the next planning step",
       "meta": "npx bmad-method, config.yaml, bmad-help",
       "status": "guide",
       "steps": [
@@ -45,7 +45,7 @@
         "href": "toolkits/setup-bmad.html"
       },
       "expertSignals": {
-        "score": "18/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/setup-bmad/bmad-agent-flow.svg",
         "chips": ["bmad-help routes next skill", "config.yaml paths verified", "PRD → epics handoff ready"]
       }
@@ -54,7 +54,7 @@
       "id": "ship",
       "pillLabel": "Ship",
       "eyebrow": "Ship",
-      "title": "Personal Hermes AI stack",
+      "title": "Keep a loop running with the laptop closed",
       "meta": "gateway, cron, .hermes.md",
       "status": "guide",
       "steps": [
@@ -72,7 +72,7 @@
         "href": "toolkits/setup-hermes-personal.html"
       },
       "expertSignals": {
-        "score": "18/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/setup-hermes-personal/hermes-stack.svg",
         "chips": ["Gateway runs without open terminal", "toolkit-education-review cron", "Repo workdir + .hermes.md"]
       }
@@ -103,7 +103,7 @@
         "href": "toolkits/score-research-and-design-loop.html"
       },
       "expertSignals": {
-        "score": "18/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/score-design-before-review/acceptance-loop.svg",
         "chips": ["Excalidraw evidence attached", "14/16 rubric before review", "First-pass acceptance bar"]
       }
@@ -130,7 +130,7 @@
         "href": "toolkits/score-research-and-design-loop.html"
       },
       "expertSignals": {
-        "score": "18/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/score-research-and-design-loop/rd-score-loop.svg",
         "chips": ["Rubric workshop artefact", "Agent score log append-only", "Research + design one bar"]
       }
@@ -139,7 +139,7 @@
       "id": "measure",
       "pillLabel": "Measure",
       "eyebrow": "Measure",
-      "title": "Self-improving toolkit loop",
+      "title": "Score the design before you share it",
       "meta": "registry, education rubric, review log",
       "status": "guide",
       "steps": [
@@ -150,10 +150,10 @@
       "useCases": [],
       "primaryCta": {
         "label": "View walkthrough",
-        "href": "toolkits/toolkit-review-loop.html"
+        "href": "toolkits/score-design-before-review.html"
       },
       "expertSignals": {
-        "score": "18/20",
+        "score": "",
         "artifactSrc": "toolkits/artefacts/toolkits-overview/card-review-loop.svg",
         "chips": ["8 published in registry", "Education rubric v3 pass", "Cron patches gaps — no invented slugs"]
       }

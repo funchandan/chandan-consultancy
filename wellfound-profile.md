@@ -9,20 +9,19 @@
 
 ## About / Bio (400–600 chars recommended)
 
-Nine years shipping products across edtech at scale, regulated enterprise, and social impact. Built and GTM'd "Create with Math" at WhiteHat Jr — a product line that contributed to the company's $300M acquisition by BYJU'S. At BYJU'S Future School I ran an eight-person user insights org across eight countries — the math vertical reached 30% of business revenue on my watch. Now leading a five-person UX pod at Birlasoft, delivering AI-assisted product and field-service experiences for Stryker and HP. I work at the intersection of strategy, research, and design — equally comfortable setting roadmap direction and getting into the detail of a user flow. Open to senior PM or Head of Product/Design roles at ambitious companies. Remote-friendly; available in 30 days.
+Nine years shipping products across edtech at scale, regulated enterprise, and social impact. Built and GTM'd "Create with Math" at WhiteHat Jr — a product line that contributed to the company's $300M acquisition by BYJU'S. At BYJU'S Future School I ran an eight-person user insights org across eight countries — the math vertical reached 30% of business revenue on my watch. Now a senior UX consultant at Birlasoft on Stryker, HP, and Moody’s. I work at the intersection of strategy, research, and design — equally comfortable setting roadmap direction and getting into the detail of a user flow. Open to senior PM or Head of Product/Design roles at ambitious companies. Remote-friendly; available in 30 days.
 
 ---
 
 ## Experience
 
 ### Birlasoft — Senior UX Consultant
-**2022 – Present | Enterprise delivery for Stryker (USA) and Hewlett Packard Enterprise**
+**2022 – Present | Enterprise delivery for Stryker (USA) and HP**
 
-- Led a five-person delivery pod (2 designers, 1 UX researcher, 1 UX writer, 1 analyst)
-- Shipped AI-assisted recommendation and workflow UX for Stryker robotic-surgery operations; used paired qualitative + SQL-driven analytics to clear bottlenecks; met 100% on-time CXO milestones
+- Shipped AI-assisted recommendation and workflow UX for Stryker robotic-surgery operations; used paired qualitative + SQL-driven analytics to clear bottlenecks; kept the experience workstream on a 15+ person team
 - Shipped AI-assisted field-service experience for HP (diagnosis, parts ordering, turnaround) — tightened decision paths for high-ambiguity agent edge cases
 - Contributed to CX and automation GTM tied to ~$2M revenue target; 27 new deals YoY, +25% consulting packages YoY
-- Codified 80+ UX templates reducing delivery time; extended Figma design system for React Native
+- Extended the field-service and hospital workflows the CV describes
 
 ---
 

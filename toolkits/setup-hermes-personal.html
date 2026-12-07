@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Personal Hermes AI stack | Chandan Sharma</title>
+  <title>Keep a loop running with the laptop closed | Chandan Sharma</title>
   <meta name="description" content="Walkthrough: install Hermes, run the gateway, schedule a cron job, and wire project context in .hermes.md for any git repo." />
   <link rel="stylesheet" href="../styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -12,8 +12,9 @@
   <link rel="stylesheet" href="../assets/motion/wp-lenis.css?v=1" />
   <script src="../assets/vendor/lenis/lenis.min.js" defer></script>
   <script src="../assets/motion/wp-lenis.js?v=1" defer></script>
+  <link rel="stylesheet" href="../assets/revamp-step3.css?v=1" />
 </head>
-<body>
+<body data-revamp-read>
   <a class="skip-to-content" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav shell" data-site-nav aria-label="Primary">
@@ -42,7 +43,6 @@
               <a href="wireframe-with-excalidraw.html">Wireframe in Excalidraw</a>
               <a href="score-design-before-review.html">Score design before review</a>
               <a href="score-research-and-design-loop.html">Score R&amp;D loop</a>
-              <a href="toolkit-review-loop.html">Toolkit review loop</a>
             </div>
             <a href="../about.html" data-nav-item="about">About</a>
           </div>
@@ -66,7 +66,6 @@
               <li><a href="wireframe-with-excalidraw.html">Wireframe in Excalidraw</a></li>
               <li><a href="score-design-before-review.html">Score design before review</a></li>
               <li><a href="score-research-and-design-loop.html">Score R&amp;D loop</a></li>
-              <li><a href="toolkit-review-loop.html">Toolkit review loop</a></li>
             </ul>
           </div>
         </div>
@@ -91,7 +90,7 @@
             <strong>After this walkthrough</strong>
             Hermes CLI on your PATH, the gateway running via launchd (or systemd on Linux), at least one scheduled cron job, and <code>.hermes.md</code> at repo root describing loops, paths, and stop conditions.
           </div>
-          <p class="toolkit-prereq"><strong>Optional on this site:</strong> maintainers who publish education walkthroughs may wire a toolkit-education cron instead  -  see <a href="toolkit-review-loop.html">Toolkit review loop</a>. That is not the default user outcome below.</p>
+          <p class="toolkit-prereq"><strong>Optional on this site:</strong> maintainers who publish education walkthroughs may wire a toolkit-education cron instead  -  see the internal review note. That is not the default user outcome below.</p>
           <ul class="toolkit-meta-strip toolkit-meta-strip--pills" aria-label="Walkthrough facts">
             <li>~30 min</li>
             <li>Self-serve</li>
@@ -319,7 +318,7 @@ hermes cron status</pre>
             <ul class="toolkit-related">
               <li><a href="setup-bmad.html">Set up BMAD in your repo &rarr;</a></li>
               <li><a href="curate-agent-skills.html">Curate high-impact agent skills &rarr;</a></li>
-              <li><a href="toolkit-review-loop.html">Self-improving toolkit loop &rarr;</a> (education maintainer cron example)</li>
+              
             </ul>
             <div class="toolkit-cta-band">
               <a class="wp-btn wp-btn--primary" href="#step-1">Run step 1</a>
@@ -343,5 +342,7 @@ hermes cron status</pre>
       <a href="mailto:chandan004sharma@gmail.com">chandan004sharma@gmail.com</a>
     </div>
   </footer>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script src="../assets/revamp-step3.js?v=1" defer></script>
 </body>
 </html>

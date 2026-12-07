@@ -11,8 +11,11 @@
   <script src="../assets/case-study-scan.js" defer></script>
   <script src="../assets/case-study-card-gallery.js?v=6" defer></script>
   <script src="../assets/case-study-hero-ab.js" defer></script>
+  <link rel="stylesheet" href="../assets/revamp-step3.css?v=1" />
 </head>
-<body class="case-scan-page case-scan-page--boutique case-scan-page--stryker-field-logistics case-scan-page--gallery">
+<body data-revamp-read class="case-scan-page case-scan-page--boutique case-scan-page--stryker-field-logistics case-scan-page--gallery">
+  <div class="revamp-beatbar" data-revamp-beatbar>Case walkthrough</div>
+
   <a class="skip-to-content" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav shell" data-site-nav aria-label="Primary">
@@ -31,14 +34,14 @@
           </div>
           <div class="nav-links nav-links--dialog" data-nav-links-dialog>
             <a href="../about.html" data-nav-item="about">About</a>
-            <a class="nav-cta nav-cta--dialog" href="mailto:hello@example.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
+            <a class="nav-cta nav-cta--dialog" href="mailto:chandan004sharma@gmail.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
           </div>
         </div>
       </dialog>
       <div class="nav-links nav-links--desktop" data-nav-links>
         <a href="../about.html" data-nav-item="about">About</a>
       </div>
-      <a class="nav-cta" href="mailto:hello@example.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
+      <a class="nav-cta" href="mailto:chandan004sharma@gmail.com?subject=Book%20a%20call" data-nav-cta>Book a call</a>
     </nav>
   </header>
 
@@ -96,7 +99,6 @@
               </div>
             </figure>
           </div>
-          <p class="case-hero-ticker__signoff">Sally · US UX · hi-fi iPhone renders v1 · portrait ticker pending spacing sign-off</p>
         </div>
         </div>
         <section class="case-project-context" aria-label="Project context">
@@ -111,7 +113,7 @@
             <div class="case-project-context__detail-item">
               <span class="case-project-context__detail-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg></span>
               <div class="case-project-context__detail-copy">
-                <span class="case-project-context__detail-text">K-8 web &amp; mobile · math learning</span>
+                <span class="case-project-context__detail-text">iOS mobile · medical devices · field ops</span>
                 <span class="case-project-context__detail-label">platform</span>
               </div>
             </div>
@@ -505,6 +507,14 @@
     </section>
 
     <div class="shell case-scan__body case-scan__body--after-gallery">
+    
+    <aside class="case-takeaway" aria-label="Takeaway tool">
+      <p class="revamp-kicker">Take this with you</p>
+      <h2>Beat map</h2>
+      <p>Name the visit from arrive to close before adding another screen.</p>
+      <p><a href="../index.html#kb-detail-beats">Open the tool</a></p>
+    </aside>
+
     <section class="case-scan-close case-scan-close--minimal" aria-label="Get in touch">
       <div class="framework-close__panel" role="group" aria-labelledby="case-close-heading">
         <h2 id="case-close-heading" class="framework-close__headline">
@@ -531,5 +541,7 @@
     </div>
   </footer>
 
+  <script src="../assets/revamp-step3.js?v=1" defer></script>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>

@@ -13,8 +13,8 @@
       } catch (_e) {}
     })();
   </script>
-  <title>Chandan Sharma | UX design leadership for high-stakes product work</title>
-  <meta name="description" content="Case studies in edtech, field service AI, and hospital logistics — how problems were framed, what shipped, and what changed. Explore the work or book a conversation." />
+  <title>Chandan Sharma | AI people can trust. Learning that sticks.</title>
+  <meta name="description" content="UX lead for the moment people decide whether to trust an AI, and for learning that sticks — from Teach For India classrooms to HP, Stryker, and BYJU's." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet" />
@@ -58,7 +58,6 @@
   <script src="assets/site-nav.js" defer></script>
   <script src="assets/vendor/lenis/lenis.min.js" defer></script>
   <script src="assets/vendor/gsap/wp-gsap-all.min.js?v=1" defer></script>
-  <script src="assets/vendor/three/wp-three-all.min.js?v=1" defer></script>
   <script src="assets/motion/wp-lenis.js?v=3" defer></script>
   <script src="assets/motion/wp-motion.js?v=4" defer></script>
   <script src="assets/motion/wp-hero-canvas-text.js?v=6" defer></script>
@@ -93,8 +92,15 @@
   <script src="assets/wp-box-bento.js?v=14" defer></script>
   <script src="assets/wp-toolkit-hero.js?v=2" defer></script>
   <script src="assets/nav-search-overlay.js?v=1" defer></script>
+  <link rel="stylesheet" href="assets/revamp-step3.css?v=1" />
+  <script>
+    if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("revamp-motion");
+    }
+  </script>
 </head>
-<body class="home-page home-page--product" data-wp-motion="lenis-root glass-scroll dot-grid bg-grid-after-hero blue-pointer" data-wp-motion-profile="portfolio-default">
+<body class="home-page home-page--product" data-wp-motion="lenis-root" data-wp-motion-profile="portfolio-default">
+  <a class="revamp-skip" href="#main">Skip to content</a>
   <div class="bg-grid-after-hero" id="bg-grid-after-hero" data-bg-grid-after-hero aria-hidden="true"></div>
   <div class="wp-motion-sentinels" hidden aria-hidden="true"></div>
   <!-- nav-pill:start -->
@@ -110,6 +116,7 @@
           <a class="nav-pill__brand brand nav__brand" href="index.html" data-nav-brand>Chandan Sharma</a>
           <div class="nav-pill__links" data-nav-links>
             <a href="#work" class="nav-pill__link nav-anchor">Work</a>
+            <a href="#knowledge-bank" class="nav-pill__link nav-anchor">Tools</a>
             <a href="#approach" class="nav-pill__link nav-anchor">Method</a>
             <a href="#connect" class="nav-pill__link nav-anchor">Connect</a>
             <a href="about.html" class="nav-pill__link nav-link-secondary" data-nav-item="about">About</a>
@@ -145,6 +152,7 @@
             </div>
             <div class="nav-links nav-links--dialog" data-nav-links-dialog>
             <a href="#work" class="nav-pill__link nav-anchor">Work</a>
+            <a href="#knowledge-bank" class="nav-pill__link nav-anchor">Tools</a>
             <a href="#approach" class="nav-pill__link nav-anchor">Method</a>
             <a href="#connect" class="nav-pill__link nav-anchor">Connect</a>
             <a href="about.html" class="nav-pill__link nav-link-secondary" data-nav-item="about">About</a>
@@ -210,215 +218,267 @@
   </header>
   <!-- nav-pill:end -->
 
-  <main id="main" tabindex="-1" data-wp-motion="journey section-depth scroll-depth edge-blur-handoff">
-    <!-- Statement viewport — WO-010 scroll-native -->
-    <section class="statement-viewport journey-act" id="hero" data-wp-motion="hero-retrogrid-morph hero-project-strip" aria-labelledby="statement-title">
-      <div class="statement-viewport__canvas">
-        <div class="wp-hero-retrogrid" aria-hidden="true">
-          <div class="wp-hero-retrogrid__projection">
-            <div class="wp-hero-retrogrid__plane">
-              <div class="wp-hero-retrogrid__lines"></div>
+  <main id="main" tabindex="-1">
+    <section class="revamp-hero" id="hero" aria-labelledby="statement-title">
+      <div class="revamp-loader" data-revamp-loader aria-hidden="true">
+        <p class="revamp-loader__kicker">The words fall. The work stays.</p>
+        <ul class="revamp-loader__words">
+          <li>Copilot</li>
+          <li>Seamless</li>
+          <li>Agentic</li>
+          <li>Delight</li>
+          <li>North star</li>
+          <li>Personalization</li>
+          <li>Synergy</li>
+          <li>Autonomous</li>
+          <li>Magic</li>
+          <li>10x</li>
+        </ul>
+      </div>
+      <div class="shell revamp-hero__inner">
+        <p class="revamp-kicker">UX lead</p>
+        <h1 id="statement-title">AI people can trust. Learning that sticks.</h1>
+        <p class="revamp-lede">I design the moment a person decides whether to trust an AI, and the learning that makes the next decision easier. From Teach For India classrooms to field service and hospital logistics.</p>
+        <a class="revamp-cta" href="#work">See the work</a>
+        <div class="revamp-glass">
+          <p class="revamp-glass__label">Locked to the work</p>
+          <dl class="revamp-figures">
+            <div>
+              <dt>150,000+</dt>
+              <dd>Paid users in a year. Create with Math.</dd>
             </div>
-          </div>
-          <div class="wp-hero-retrogrid__fade"></div>
-          <div class="wp-hero-light-rays" data-hero-light-rays aria-hidden="true">
-            <div class="wp-hero-light-rays__inner">
-              <div class="wp-hero-light-rays__glow wp-hero-light-rays__glow--a"></div>
-              <div class="wp-hero-light-rays__glow wp-hero-light-rays__glow--b"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
-              <div class="wp-hero-light-rays__ray" aria-hidden="true"></div>
+            <div>
+              <dt>4×+</dt>
+              <dd>Partner schools, 18 to 80+. ScrapLabs.</dd>
             </div>
-          </div>
+            <div>
+              <dt>~4 days → &lt;1</dt>
+              <dd>Submission time. Moody’s underwriting.</dd>
+            </div>
+            <div>
+              <dt>1–2 visits</dt>
+              <dd>Saved when the tech arrives with the part. HP.</dd>
+            </div>
+            <div>
+              <dt>+4.1 years</dt>
+              <dd>Reading growth, one class, one year. Teach For India.</dd>
+            </div>
+          </dl>
         </div>
-        <div class="wp-hero-flash" aria-hidden="true"></div>
-        <div class="statement-viewport__inner shell">
-          <h1 id="statement-title" class="statement-viewport__display" aria-label="Customer Experience">
-            <span class="statement-viewport__display-sentence" aria-live="polite" aria-atomic="true">
-              <span class="wp-hero-keyword" data-hero-keyword>
-                <span
-                  class="wp-hero-canvas-text"
-                  data-wp-motion="hero-canvas-text"
-                  data-canvas-text="Customer Experience"
-                  data-canvas-kw-index="0"
-                >Customer Experience</span>
-                <span class="wp-hero-keyword__seo">
-                  Customer Experience, Concept Validation, User Acquisition, Systems, Building, Systems Design
-                </span>
-              </span>
-            </span>
-          </h1>
-        </div>
-        <a class="statement-viewport__scroll-cue" href="#work" aria-label="Scroll to case studies">
-          <span>Scroll</span>
-          <span class="statement-viewport__scroll-cue-icon" aria-hidden="true"></span>
-        </a>
       </div>
     </section>
 
-    <section class="wp-box-bento-ledge" data-box-bento-ledge data-wp-motion="bento-text-reveal" aria-label="Explore pathways">
+    <section id="try-it" class="revamp-band" data-revamp-warp aria-labelledby="try-heading">
       <div class="shell">
-        <div class="wp-box-bento" data-box-bento>
-          <div class="bento-grid">
-            <div class="bento-card bento-card--toolkits" data-hero-bento-toolkits data-toolkit-cardswap-root data-toolkit-hero>
-              <div class="bento-card__panel bento-card__panel--toolkits">
-                <div class="bento-toolkit-pills" data-toolkit-pills role="tablist" aria-label="Programme stages">
-                  <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="research" aria-selected="true">Research</button>
-                  <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="clarify" aria-selected="false" tabindex="-1">Clarify</button>
-                  <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="ship" aria-selected="false" tabindex="-1">Ship</button>
-                  <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="measure" aria-selected="false" tabindex="-1">Measure</button>
-                </div>
-                <div class="toolkit-hero__gallery">
-                  <div class="toolkit-hero__artifact">
-                    <img data-toolkit-artifact src="toolkits/artefacts/toolkits-overview/card-skills.svg" alt="Curate agent skills artefact" width="320" height="240" decoding="async" />
-                    <span class="toolkit-hero__score" data-toolkit-score>19/20</span>
-                  </div>
-                  <div class="toolkit-hero__walkthrough">
-                    <div class="bento-toolkit-swap" data-toolkit-cardswap>
-                  <div
-                    class="card-swap-container"
-                    data-card-swap
-                    data-delay="5000"
-                    data-pause-on-hover="true"
-                    data-card-distance="0"
-                    data-vertical-distance="0"
-                    data-y-drop="0"
-                    data-skew="0"
-                    data-easing="power"
-                    aria-live="polite"
-                  >
-                    <div class="card" data-toolkit-stage="research">
-                      <p class="card__eyebrow">Research</p>
-                      <h3 class="card__title">Curate high-impact agent skills</h3>
-                      <p class="card__meta">skills-picks.yaml, npx skills, top 10 picks</p>
-                      <ol class="card__steps">
-                        <li>Audit installed skills and sources in skills-lock.json.</li>
-                        <li>Install targeted skills from BMAD, Hermes, or WDS.</li>
-                        <li>Pin a short list in .hermes.md or skills-picks.yaml.</li>
-                      </ol>
-                      <div class="card__footer">
-                        <span class="card__status card__status--guide">guide</span>
-                        <a class="card__cta" href="toolkits/curate-agent-skills.html">View walkthrough <span aria-hidden="true">→</span></a>
-                      </div>
-                    </div>
-                    <div class="card" data-toolkit-stage="clarify">
-                      <p class="card__eyebrow">Clarify</p>
-                      <h3 class="card__title">Set up BMAD in your repo</h3>
-                      <p class="card__meta">npx bmad-method, config.yaml, bmad-help</p>
-                      <ol class="card__steps">
-                        <li>Install BMAD Method and verify _bmad/bmm/config.yaml paths.</li>
-                        <li>Load skills via npx skills add from BMAD-METHOD.</li>
-                        <li>Run bmad-help to get the next recommended planning skill.</li>
-                      </ol>
-                      <div class="card__footer">
-                        <span class="card__status card__status--guide">guide</span>
-                        <a class="card__cta" href="toolkits/setup-bmad.html">View walkthrough <span aria-hidden="true">→</span></a>
-                      </div>
-                    </div>
-                    <div class="card" data-toolkit-stage="ship">
-                      <p class="card__eyebrow">Ship</p>
-                      <h3 class="card__title">Personal Hermes AI stack</h3>
-                      <p class="card__meta">gateway, cron, .hermes.md</p>
-                      <ol class="card__steps">
-                        <li>Install Hermes CLI and set repo workdir.</li>
-                        <li>Install gateway so cron runs without an open terminal.</li>
-                        <li>Create toolkit-education-review cron and .hermes.md.</li>
-                      </ol>
-                      <div class="card__footer">
-                        <span class="card__status card__status--guide">guide</span>
-                        <a class="card__cta" href="toolkits/setup-hermes-personal.html">View walkthrough <span aria-hidden="true">→</span></a>
-                      </div>
-                    </div>
-                    <div class="card" data-toolkit-stage="measure">
-                      <p class="card__eyebrow">Measure</p>
-                      <h3 class="card__title">Self-improving toolkit loop</h3>
-                      <p class="card__meta">registry, education rubric, review log</p>
-                      <ol class="card__steps">
-                        <li>Add walkthroughs only to walkthrough-registry.yaml.</li>
-                        <li>Score pages against _education-rubric.md v2.</li>
-                        <li>Let Hermes cron patch gaps until all published pages pass.</li>
-                      </ol>
-                      <div class="card__footer">
-                        <span class="card__status card__status--guide">guide</span>
-                        <a class="card__cta" href="toolkits/toolkit-review-loop.html">View walkthrough <span aria-hidden="true">→</span></a>
-                      </div>
-                    </div>
-                  </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="toolkit-hero__chips" data-toolkit-chips aria-label="Expert signals">
-                  <span class="toolkit-hero__chip toolkit-hero__chip--pass">skills-lock.json audited</span>
-                  <span class="toolkit-hero__chip">BMAD + Hermes sources pinned</span>
-                  <span class="toolkit-hero__chip">Top 10 — not skill roulette</span>
-                </div>
-              </div>
+        <p class="revamp-kicker">Try it first</p>
+        <h2 id="try-heading">Predict, then the case answers.</h2>
+        <p class="revamp-lede">Three decisions from the work. Choose before you open the reason.</p>
+        <ol class="revamp-transcript" data-revamp-transcript>
+          <li data-revamp-line>A printer fails on a truck. The model can name a fault. The link is often down.</li>
+          <li data-revamp-line>Points pile up while attendance falls. The shop is not built yet.</li>
+          <li data-revamp-line>A hospital visit is split across calls and spreadsheets.</li>
+        </ol>
+
+        <form class="revamp-q" data-revamp-quiz data-answer="override" aria-labelledby="q-hp">
+          <p class="revamp-kicker">HP field service</p>
+          <h3 id="q-hp">The model can be offline, and a wrong part means another visit. What do you ship first?</h3>
+          <fieldset class="revamp-choices">
+            <legend class="visually-hidden">HP decision</legend>
+            <label class="revamp-choice"><input type="radio" name="q-hp" value="auto" /> Auto-order the highest-confidence part.</label>
+            <label class="revamp-choice"><input type="radio" name="q-hp" value="override" /> Show the diagnosis, and keep a human override when the model is offline.</label>
+            <label class="revamp-choice"><input type="radio" name="q-hp" value="hide" /> Hide the model until it is certain.</label>
+          </fieldset>
+          <p class="revamp-result" data-revamp-result role="status"></p>
+          <details class="revamp-answer">
+            <summary>What the case did</summary>
+            <p><strong>Override, including offline.</strong> The shipped path is symptom, diagnosis, parts, with a safe human override when the link drops. Technicians then arrive with the right parts: 1–2 visits saved, and 3–4 days of post-sales time. Auto-ordering the top guess creates the extra visit. Hiding the model leaves the delay the pilots were already stuck in. They paused because they could not tell what was live, partial, or safe offline.</p>
+          </details>
+        </form>
+
+        <form class="revamp-q" data-revamp-quiz data-answer="journey" aria-labelledby="q-byju">
+          <p class="revamp-kicker">BYJU’S FutureSchool</p>
+          <h3 id="q-byju">Attendance is falling and points have nowhere to go. What comes first?</h3>
+          <fieldset class="revamp-choices">
+            <legend class="visually-hidden">Loyalty decision</legend>
+            <label class="revamp-choice"><input type="radio" name="q-byju" value="journey" /> One earn-and-spend journey, and two currencies collapsed into one story, before the shop.</label>
+            <label class="revamp-choice"><input type="radio" name="q-byju" value="avatars" /> Avatar rewards, so the shop feels alive on day one.</label>
+            <label class="revamp-choice"><input type="radio" name="q-byju" value="shop" /> The full marketplace, edge cases included, before a single ledger.</label>
+          </fieldset>
+          <p class="revamp-result" data-revamp-result role="status"></p>
+          <details class="revamp-answer">
+            <summary>What the case did</summary>
+            <p><strong>The journey, then the shop.</strong> Engineering got one earn-and-spend story, and two currencies became one, before marketplace UI scaled. Avatars are a delight layer after the loop is legible. A shop full of edge cases, with no single ledger, gives learners more rules and nowhere obvious to spend.</p>
+          </details>
+        </form>
+
+        <form class="revamp-q" data-revamp-quiz data-answer="beats" aria-labelledby="q-stryker">
+          <p class="revamp-kicker">Stryker</p>
+          <h3 id="q-stryker">Reps run one hospital visit across calls and spreadsheets. What is the first structural move?</h3>
+          <fieldset class="revamp-choices">
+            <legend class="visually-hidden">Hospital logistics decision</legend>
+            <label class="revamp-choice"><input type="radio" name="q-stryker" value="dashboard" /> A regional dashboard of every open order.</label>
+            <label class="revamp-choice"><input type="radio" name="q-stryker" value="beats" /> A beat map of the visit, then one mobile thread from arrive through close.</label>
+            <label class="revamp-choice"><input type="radio" name="q-stryker" value="fields" /> More surgeon-preference fields on the first screen.</label>
+          </fieldset>
+          <p class="revamp-result" data-revamp-result role="status"></p>
+          <details class="revamp-answer">
+            <summary>What the case did</summary>
+            <p><strong>The beat map.</strong> The visit became ten beats on one mobile thread, from arrive through close, with surgeon preferences on the beats where the rep acts. A regional dashboard answers a manager. A wall of preference fields, before the visit has a sequence, asks the rep to remember the day instead of walking it.</p>
+          </details>
+        </form>
+      </div>
+    </section>
+
+    <section id="knowledge-bank" class="revamp-band" data-revamp-warp aria-labelledby="kb-heading">
+      <div class="shell">
+        <p class="revamp-kicker">Trust and learning</p>
+        <h2 id="kb-heading">AI Knowledge Bank</h2>
+        <p class="revamp-lede">Eight tools drawn from the cases. Filter them, or press <kbd class="revamp-kbd">⌘K</kbd>.</p>
+        <div class="revamp-filter-row">
+          <label class="visually-hidden" for="kb-filter">Filter tools</label>
+          <input id="kb-filter" class="revamp-filter" data-revamp-filter type="search" placeholder="Filter by trust, learning, field, hospital" autocomplete="off" />
+          <p data-revamp-filter-count aria-live="polite">8 tools</p>
+        </div>
+        <div class="revamp-kb__layout">
+          <div class="revamp-kb__stage" data-revamp-paper aria-hidden="true"></div>
+          <div>
+            <div class="revamp-dock" data-revamp-dock role="list" aria-label="Knowledge bank tools">
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="trust" data-kb-tags="trust field hp" aria-pressed="true"><span class="revamp-dock__kicker">Trust</span><span class="revamp-dock__name">Trust-calibration checklist</span><span class="revamp-dock__from">HP field service</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="earn" data-kb-tags="learning loyalty byju" aria-pressed="false"><span class="revamp-dock__kicker">Learning</span><span class="revamp-dock__name">Earn-and-spend test</span><span class="revamp-dock__from">BYJU’S FutureSchool</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="beats" data-kb-tags="hospital stryker logistics" aria-pressed="false"><span class="revamp-dock__kicker">Hospital</span><span class="revamp-dock__name">Beat map</span><span class="revamp-dock__from">Stryker</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="outcomes" data-kb-tags="learning classrooms teach" aria-pressed="false"><span class="revamp-dock__kicker">Learning</span><span class="revamp-dock__name">Outcome mapper</span><span class="revamp-dock__from">Teach For India</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="parts" data-kb-tags="trust field hp parts" aria-pressed="false"><span class="revamp-dock__kicker">Trust</span><span class="revamp-dock__name">Parts-before-dispatch check</span><span class="revamp-dock__from">HP field service</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="triage" data-kb-tags="trust underwriting moodys" aria-pressed="false"><span class="revamp-dock__kicker">Trust</span><span class="revamp-dock__name">Submission triage</span><span class="revamp-dock__from">Moody’s</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="referral" data-kb-tags="learning growth math" aria-pressed="false"><span class="revamp-dock__kicker">Learning</span><span class="revamp-dock__name">Referral loop</span><span class="revamp-dock__from">Create with Math</span></button>
+              <button type="button" class="revamp-dock__card" role="listitem" data-kb-id="rollout" data-kb-tags="hospital stryker rollout" aria-pressed="false"><span class="revamp-dock__kicker">Hospital</span><span class="revamp-dock__name">Rollout sequencer</span><span class="revamp-dock__from">Stryker</span></button>
             </div>
-            <div class="bento-reviews-embed bento-reviews-embed--compact" data-hero-bento-reviews-card data-wp-motion="bento-testimonial-box">
-              <div
-                class="bento-animated-testimonials-shell bento-bg-artifact bento-bg-artifact--testimonial-box"
-                data-bento-bg-artifact="testimonial-box"
-                data-hero-bento-reviews
-              >
-                <div class="bento-animated-testimonials" data-bento-animated-testimonials data-embedded="true">
-                  <div class="bento-animated-testimonials__grid">
-                    <div class="bento-animated-testimonials__media" data-bento-testimonial-avatars hidden>
-                      <img class="bento-animated-testimonials__avatar is-active" src="https://api.dicebear.com/9.x/avataaars/svg?seed=Spencer%20W." alt="" width="120" height="120" draggable="false" />
-                    </div>
-                    <div class="bento-animated-testimonials__copy">
-                      <p class="bento-animated-testimonials__name" data-bento-testimonial-name>Spencer W.</p>
-                      <p class="bento-animated-testimonials__designation" data-bento-testimonial-designation>Fortune 100 VP-Product</p>
-                      <p class="bento-animated-testimonials__quote" data-bento-testimonial-quote>Chandan's design perception is well ahead of what I could imagine as a business leader. I like his approach very much.</p>
-                      <div class="bento-animated-testimonials__nav">
-                        <button type="button" class="bento-animated-testimonials__nav-btn" data-bento-testimonial-prev aria-label="Previous review"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-                        <button type="button" class="bento-animated-testimonials__nav-btn" data-bento-testimonial-next aria-label="Next review"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="bento-card bento-card--quiz" data-hero-bento-quiz data-wp-motion="bento-sortable-quiz">
-              <div class="bento-card__panel bento-card__panel--quiz">
-                <div
-                  class="bento-quiz-mount"
-                  data-bento-quiz-widget
-                  data-bento-quiz-data='{"eyebrow":"Test yourself!","title":"What matters when building your website?","description":"Who said learning cannot be engaging?","hint":"Drag to rank · most critical first","items":[{"id":"map-journey","text":"Map earn/spend journeys (US + IN)","rationale":"One clear story before marketplace UI scales."},{"id":"align-metric","text":"One north-star metric with product + GTM","rationale":"Shared success measure before surface debates."},{"id":"moderated-test","text":"Moderated tests on production stimulus","rationale":"Validate with real learners in US + India."},{"id":"marketplace","text":"Marketplace mechanics + edge cases","rationale":"Earn/spend rules need defensible boundaries."},{"id":"avatar","text":"Avatar rewards as a fast follow","rationale":"Delight layer after the core loop works."}],"expertOrder":["map-journey","align-metric","moderated-test","marketplace","avatar"],"startOrder":["avatar","marketplace","moderated-test","align-metric","map-journey"],"caseHref":"#connect","caseCta":"Get your free web presence audit today"}'
-                  aria-live="polite"
-                >
-                  <div class="bento-quiz" data-bento-quiz-root data-bento-quiz-play>
-                    <div class="bento-quiz__header">
-                      <p class="bento-quiz__eyebrow" data-bento-quiz-eyebrow>Test yourself!</p>
-                      <h3 class="bento-quiz__title" data-bento-quiz-title>What matters when building your website?</h3>
-                      <p class="bento-quiz__desc" data-bento-quiz-desc>Who said learning cannot be engaging?</p>
-                      <p class="bento-quiz__hint">Drag to rank · most critical first</p>
-                    </div>
-                    <ul class="bento-quiz__list" data-bento-quiz-list role="list">
-                      <li class="bento-quiz__row" data-bento-quiz-item="avatar" draggable="true"><span class="bento-quiz__rank" aria-hidden="true">1</span><span class="bento-quiz__label">Avatar rewards as a fast follow</span><span class="bento-quiz__handle" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg></span></li>
-                      <li class="bento-quiz__row" data-bento-quiz-item="marketplace" draggable="true"><span class="bento-quiz__rank" aria-hidden="true">2</span><span class="bento-quiz__label">Marketplace mechanics + edge cases</span><span class="bento-quiz__handle" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg></span></li>
-                      <li class="bento-quiz__row" data-bento-quiz-item="moderated-test" draggable="true"><span class="bento-quiz__rank" aria-hidden="true">3</span><span class="bento-quiz__label">Moderated tests on production stimulus</span><span class="bento-quiz__handle" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg></span></li>
-                      <li class="bento-quiz__row" data-bento-quiz-item="align-metric" draggable="true"><span class="bento-quiz__rank" aria-hidden="true">4</span><span class="bento-quiz__label">One north-star metric with product + GTM</span><span class="bento-quiz__handle" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg></span></li>
-                      <li class="bento-quiz__row" data-bento-quiz-item="map-journey" draggable="true"><span class="bento-quiz__rank" aria-hidden="true">5</span><span class="bento-quiz__label">Map earn/spend journeys (US + IN)</span><span class="bento-quiz__handle" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg></span></li>
-                    </ul>
-                    <button type="button" class="bento-quiz__submit" data-bento-quiz-submit disabled>Check my ranking</button>
-                  </div>
-                </div>
-              </div>
-              <div class="bento-card__shade" aria-hidden="true"></div>
-            </div>
+            <article class="revamp-kb__detail is-active" id="kb-detail-trust" data-kb-detail>
+              <h3>Trust-calibration checklist</h3>
+              <p>Before a technician acts on a suggestion.</p>
+              <ol>
+                <li>Is this output live, partial, or offline?</li>
+                <li>Can a person override it without penalty?</li>
+                <li>Will the part be on the truck if they commit?</li>
+              </ol>
+              <a href="case-studies/hp-field-service-ai.html">Open the HP case</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-earn" data-kb-detail>
+              <h3>Earn-and-spend test</h3>
+              <p>Before a rewards shop gets a single extra screen.</p>
+              <ol>
+                <li>Can a learner say how a point is earned?</li>
+                <li>Can they name one place it is spent?</li>
+                <li>Is there one balance, or two stories?</li>
+              </ol>
+              <a href="case-studies/points-marketplace-foundational.html">Open the loyalty case</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-beats" data-kb-detail>
+              <h3>Beat map</h3>
+              <p>Before another screen is added to a visit.</p>
+              <ol>
+                <li>Name the beats from arrive to close.</li>
+                <li>Put each fact on the beat where someone acts.</li>
+                <li>Refuse a second thread for the same part.</li>
+              </ol>
+              <a href="case-studies/stryker-field-logistics.html">Open the Stryker case</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-outcomes" data-kb-detail>
+              <h3>Outcome mapper</h3>
+              <p>Before a learning programme calls itself a success.</p>
+              <ol>
+                <li>Whose path is supposed to change?</li>
+                <li>What would you count in one year?</li>
+                <li>What would falsify the story?</li>
+              </ol>
+              <a href="about.html#experience-heading">See the classroom chapter</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-parts" data-kb-detail>
+              <h3>Parts-before-dispatch check</h3>
+              <p>The visit is wasted if the part is wrong.</p>
+              <ol>
+                <li>Does the diagnosis name a part, not a list of maybes?</li>
+                <li>Does the technician confirm before reserve?</li>
+                <li>What happens when the model is offline?</li>
+              </ol>
+              <a href="case-studies/hp-field-service-ai.html#beat_recommendations">See the parts recommendation</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-triage" data-kb-detail>
+              <h3>Submission triage</h3>
+              <p>An underwriter should not spend four days on a file that can be returned.</p>
+              <ol>
+                <li>What is incomplete, and who can fix it?</li>
+                <li>What can be auto-rejected with a reason?</li>
+                <li>What must a person still sign?</li>
+              </ol>
+              <a href="cv/cv-design.html">The figure is on the CV</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-referral" data-kb-detail>
+              <h3>Referral loop</h3>
+              <p>From one test user to a launch cohort.</p>
+              <ol>
+                <li>Who is the first person, recruited by hand?</li>
+                <li>What do they pass on, and to whom?</li>
+                <li>When does the loop stop being the product?</li>
+              </ol>
+              <a href="about.html">Create with Math, on About</a>
+            </article>
+            <article class="revamp-kb__detail" id="kb-detail-rollout" data-kb-detail>
+              <h3>Rollout sequencer</h3>
+              <p>A hospital network does not go live all at once.</p>
+              <ol>
+                <li>Which role goes first?</li>
+                <li>Which access, then which geography?</li>
+                <li>What content has to be local before the next ring?</li>
+              </ol>
+              <a href="case-studies/stryker-field-logistics.html">Open the Stryker case</a>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="journey-act" data-wp-motion="work-reveal work-case-reveal work-case-depth work-case-evidence-3d work-case-evidence-fps" aria-labelledby="work-heading">
+    <section id="impact" class="revamp-band" data-revamp-impact data-revamp-warp aria-labelledby="impact-heading">
+      <div class="shell">
+        <p class="revamp-kicker">Impact</p>
+        <h2 id="impact-heading">From classrooms to enterprise AI.</h2>
+        <p class="revamp-lede">It starts with first-generation learners and ends where a confused screen costs a visit, a cancelled order, or a day of an underwriter’s time. Same bar: say it so it sticks, then design the system around that.</p>
+        <div class="revamp-library" data-revamp-library>
+          <article class="revamp-library__card">
+            <p class="revamp-kicker">Classrooms</p>
+            <h3>Teach For India</h3>
+            <p>+4.1 years of reading growth in one year for a Grade 8 class at risk of dropping out. Attendance across two classes moved from the low 30%s to the high 90%s. 9 in 10 became first-generation college graduates.</p>
+          </article>
+          <article class="revamp-library__card">
+            <p class="revamp-kicker">Schools</p>
+            <h3>ScrapLabs</h3>
+            <p>Partner schools grew 4×+, from 18 to 80+, by building the programme people actually showed up for.</p>
+          </article>
+          <article class="revamp-library__card">
+            <p class="revamp-kicker">Learning at scale</p>
+            <h3>Create with Math, then BYJU’S</h3>
+            <p>One test user became 150,000+ paid users in a year. The math programme then ran across 8 countries, grew to about 30% of business revenue, and lifted MAU about 40%.</p>
+          </article>
+          <article class="revamp-library__card">
+            <p class="revamp-kicker">Enterprise AI</p>
+            <h3>HP, Stryker, Moody’s</h3>
+            <p>Technicians save 1–2 visits. Hospital rollout is sequenced by role, access, and geography. New-to-bound submission time moves from about 4 days to under a day.</p>
+          </article>
+        </div>
+        <p class="revamp-impact__caption" data-revamp-impact-caption>Classrooms. Teach For India, one year, a path you can count.</p>
+      </div>
+    </section>
+
+    <section id="work" class="journey-act revamp-gallery" data-revamp-gallery data-revamp-warp aria-labelledby="work-heading">
+      <svg class="revamp-distort-defs" aria-hidden="true">
+        <filter id="revamp-scroll-distort" x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence type="turbulence" baseFrequency="0.015 0.04" numOctaves="2" seed="3" result="noise" />
+          <feDisplacementMap id="revamp-disp" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </svg>
       <div class="wp-work-atmosphere" aria-hidden="true"></div>
       <div class="shell">
         <h2 id="work-heading" class="wp-section-display wp-section-display--on-dark">Selected work</h2>
+        <div class="revamp-gallery__track" data-revamp-track>
 
         <article class="wp-project-case" id="project-points-marketplace" data-project-index="01" aria-labelledby="project-points-marketplace-title">
           <div class="wp-project-case__inner">
@@ -441,6 +501,11 @@
                 </div>
               </dl>
               <p class="wp-project-case__impact" aria-label="Programme impact">2&rarr;1 CURRENCIES &middot; 3 JOURNEY STAGES &middot; 15 FRAME-MAPPED THEMES</p>
+              <ul class="revamp-chips" aria-label="Proof">
+                <li>2→1 currencies</li>
+                <li>15 moderated sessions</li>
+                <li>US and India</li>
+              </ul>
               <div class="wp-project-case__body">
                 <p>Attendance and time on platform were falling while points piled up with nowhere to go. I framed the gap with product, built wallet and marketplace flows on the design system, and ran 15 moderated sessions in the US and India. Engineering got one earn-and-spend story to ship before the shop scaled.</p>
               </div>
@@ -478,6 +543,11 @@
                 </div>
               </dl>
               <p class="wp-project-case__impact" aria-label="Programme impact">&minus;4 TAPS TO PARTS COMMIT &middot; 3 AI STATES DEFINED &middot; OVERRIDE ON EVERY SUGGESTION</p>
+              <ul class="revamp-chips" aria-label="Proof">
+                <li>Override on every suggestion</li>
+                <li>3 AI states</li>
+                <li>1–2 visits saved</li>
+              </ul>
               <div class="wp-project-case__body">
                 <p>Technicians in pilot reviews paused between AI diagnosis and parts ordering, unsure what was live or safe offline. I mapped diagnosis-to-parts on the truck, designed next-best action with overrides, and validated flows with field pilots before React Native handoff.</p>
               </div>
@@ -515,6 +585,11 @@
                 </div>
               </dl>
               <p class="wp-project-case__impact" aria-label="Programme impact">10 LIFECYCLE BEATS &middot; 1 SERIAL TRACE PATH &middot; FEWER OPS CALLS MID-VISIT</p>
+              <ul class="revamp-chips" aria-label="Proof">
+                <li>10 lifecycle beats</li>
+                <li>1 mobile thread</li>
+                <li>Arrive to close</li>
+              </ul>
               <div class="wp-project-case__body">
                 <p>Reps juggled orders, serials, and returns across calls and spreadsheets during hospital visits. I mapped the full part lifecycle and designed one mobile thread from arrive through close, with surgeon preferences at the beats where reps act.</p>
               </div>
@@ -530,6 +605,107 @@
             </div>
           </div>
         </article>
+      
+        <article class="revamp-venture" id="project-lumenhaus" aria-labelledby="project-lumenhaus-title">
+          <p class="revamp-kicker">Venture</p>
+          <h3 id="project-lumenhaus-title">What does an AI marketing engine look like when you build it yourself?</h3>
+          <ul class="revamp-chips" aria-label="Proof">
+            <li>AI marketing engine</li>
+            <li>my.lumenhaus.app</li>
+          </ul>
+          <p>Lumenhaus is a product I built, not a client case. It is the same question as the enterprise work: can a person see what the system is about to do?</p>
+          <a href="https://my.lumenhaus.app" rel="noopener noreferrer">Open my.lumenhaus.app</a>
+        </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="builders-bench" class="revamp-band revamp-bench" data-revamp-warp aria-labelledby="bench-heading">
+      <div class="shell">
+        <p class="revamp-kicker">Builder’s bench</p>
+        <h2 id="bench-heading">Walkthroughs, named by the outcome.</h2>
+        <p class="revamp-lede">The agent stack sits down here. Each page is still a runnable walkthrough. The review loop stays an internal note.</p>
+        <div class="bento-card bento-card--toolkits" data-toolkit-cardswap-root data-toolkit-hero>
+          <div class="bento-card__panel bento-card__panel--toolkits">
+            <div class="bento-toolkit-pills" data-toolkit-pills role="tablist" aria-label="Walkthrough outcomes">
+              <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="research" aria-selected="true">Curate</button>
+              <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="clarify" aria-selected="false" tabindex="-1">Plan</button>
+              <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="ship" aria-selected="false" tabindex="-1">Run</button>
+              <button type="button" class="bento-toolkit-pill" role="tab" data-toolkit-pill="measure" aria-selected="false" tabindex="-1">Score</button>
+            </div>
+            <div class="toolkit-hero__gallery">
+              <div class="toolkit-hero__walkthrough">
+                <div class="bento-toolkit-swap" data-toolkit-cardswap>
+                  <div class="card-swap-container" data-card-swap data-delay="5000" data-pause-on-hover="true" data-card-distance="0" data-vertical-distance="0" data-y-drop="0" data-skew="0" data-easing="power" aria-live="polite">
+                    <div class="card" data-toolkit-stage="research">
+                      <div class="revamp-paper-face" data-paper-face>
+                        <p class="card__eyebrow">Curate</p>
+                        <h3 class="card__title">Pin the ten skills you will actually run</h3>
+                        <p class="card__meta">Not a library. A short list.</p>
+                        <ol class="card__steps">
+                          <li>Audit what is installed.</li>
+                          <li>Add only the skills a session will call.</li>
+                          <li>Write down why each one stays.</li>
+                        </ol>
+                        <div class="card__footer"><a class="card__cta" href="toolkits/curate-agent-skills.html">Open the walkthrough</a></div>
+                      </div>
+                    </div>
+                    <div class="card" data-toolkit-stage="clarify">
+                      <div class="revamp-paper-face" data-paper-face>
+                        <p class="card__eyebrow">Plan</p>
+                        <h3 class="card__title">Know the next planning step</h3>
+                        <p class="card__meta">BMAD, pointed at this repo.</p>
+                        <ol class="card__steps">
+                          <li>Install and check the config paths.</li>
+                          <li>Load the skills you named above.</li>
+                          <li>Ask the method what to run next.</li>
+                        </ol>
+                        <div class="card__footer"><a class="card__cta" href="toolkits/setup-bmad.html">Open the walkthrough</a></div>
+                      </div>
+                    </div>
+                    <div class="card" data-toolkit-stage="ship">
+                      <div class="revamp-paper-face" data-paper-face>
+                        <p class="card__eyebrow">Run</p>
+                        <h3 class="card__title">Keep a loop running with the laptop closed</h3>
+                        <p class="card__meta">Hermes gateway and cron.</p>
+                        <ol class="card__steps">
+                          <li>Point the CLI at the repo.</li>
+                          <li>Install the gateway.</li>
+                          <li>Leave a job that does not need an open terminal.</li>
+                        </ol>
+                        <div class="card__footer"><a class="card__cta" href="toolkits/setup-hermes-personal.html">Open the walkthrough</a></div>
+                      </div>
+                    </div>
+                    <div class="card" data-toolkit-stage="measure">
+                      <div class="revamp-paper-face" data-paper-face>
+                        <p class="card__eyebrow">Score</p>
+                        <h3 class="card__title">Score the design before you share it</h3>
+                        <p class="card__meta">A rubric, then a review.</p>
+                        <ol class="card__steps">
+                          <li>Write the intent in one sentence.</li>
+                          <li>Score against the rubric with the artefact in view.</li>
+                          <li>Share only what clears the bar.</li>
+                        </ol>
+                        <div class="card__footer"><a class="card__cta" href="toolkits/score-design-before-review.html">Open the walkthrough</a></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="revamp-bench-grid">
+          <a href="toolkits/curate-agent-skills.html"><strong>Pin the ten skills you will actually run</strong><span>Curate the agent skills worth installing.</span></a>
+          <a href="toolkits/setup-bmad.html"><strong>Know the next planning step</strong><span>BMAD in the repo, then the next skill.</span></a>
+          <a href="toolkits/setup-hermes-personal.html"><strong>Keep a loop running with the laptop closed</strong><span>Gateway, cron, and a repo-aware note.</span></a>
+          <a href="toolkits/score-design-before-review.html"><strong>Score the design before you share it</strong><span>Rubric and evidence, then the review.</span></a>
+          <a href="toolkits/score-research-and-design-loop.html"><strong>Hold research and design to one bar</strong><span>The same pass for synthesis and screens.</span></a>
+          <a href="toolkits/wireframe-with-excalidraw.html"><strong>Leave a layout someone can build</strong><span>Structure on the canvas, intent in the spec.</span></a>
+          <a href="toolkits/wds-design-loop.html"><strong>Hand off a design without one long chat</strong><span>Saga, Freya, Mimir, then a handoff file.</span></a>
+          <a href="toolkits/decision-teardown.html"><strong>Name the bet before you draw the screen</strong><span>A decision teardown, not a wireframe first.</span></a>
+        </div>
       </div>
     </section>
 
@@ -631,52 +807,29 @@
         </div>
       </div>
     </section>
+  </main>
 
-    <section id="connect" class="wp-connect journey-act" data-wp-motion="connect-reveal" aria-labelledby="connect-heading">
-      <div class="wp-connect-atmosphere" aria-hidden="true"></div>
-      <div class="shell wp-connect__inner">
-        <h2 id="connect-heading" class="wp-section-display wp-section-display--on-dark">Connect</h2>
-        <p class="wp-connect__lede">Email, CV, or LinkedIn &mdash; pick what fits after you&rsquo;ve seen the work.</p>
-        <div class="wp-connect__actions">
-          <a class="wp-pill" href="cv/pdf/cv-design.pdf" download>Download CV</a>
-          <a class="wp-pill wp-pill--on-dark" href="https://www.linkedin.com/in/chandansrma/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+    <section id="connect" class="revamp-reveal" data-revamp-warp aria-labelledby="connect-heading">
+      <div class="revamp-reveal__panel">
+        <p class="revamp-kicker" style="color: rgba(245,245,247,0.72)">Connect</p>
+        <h2 id="connect-heading">A decision worth a second opinion.</h2>
+        <p>Book 30 minutes, or take the CV. Email is chandan004sharma@gmail.com.</p>
+        <div class="revamp-reveal__actions">
+          <a class="revamp-cta" href="mailto:chandan004sharma@gmail.com?subject=Book%20a%2030-minute%20call">Book a 30-minute call</a>
+          <a class="revamp-reveal__secondary" href="cv/pdf/cv-design.pdf" download>Download CV</a>
+          <a class="revamp-reveal__secondary" href="https://www.linkedin.com/in/chandansrma/" rel="noopener noreferrer">LinkedIn</a>
         </div>
-        <p class="wp-connect__meta">
-          <a class="wp-link-text wp-link-text--on-dark" href="mailto:chandan004sharma@gmail.com">chandan004sharma@gmail.com</a>
-        </p>
+        <nav class="revamp-reveal__actions" aria-label="More">
+          <a class="revamp-reveal__secondary" href="services.html">Services</a>
+          <a class="revamp-reveal__secondary" href="toolkits.html">Toolkits</a>
+          <a class="revamp-reveal__secondary" href="work.html">All work</a>
+        </nav>
       </div>
     </section>
 
-  </main>
-
-  <div class="wp-edge-blur-shell" data-wp-edge-blur-handoff aria-hidden="true">
-    <div class="wp-edge-blur wp-edge-blur--seam" data-edge-blur-seam aria-hidden="true">
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-    </div>
-    <div class="wp-edge-blur wp-edge-blur--bottom" data-edge-blur-bottom aria-hidden="true">
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-      <div class="wp-edge-blur__layer" aria-hidden="true"></div>
-    </div>
-  </div>
-
-  <footer class="site-footer site-footer--product">
-    <div class="shell site-footer__row">
-      <span class="site-footer__name">Chandan Sharma</span>
-      <nav class="site-footer__tertiary" aria-label="More">
-        <a class="wp-link-text" href="services.html">Services</a>
-        <span class="site-footer__sep" aria-hidden="true">·</span>
-        <a class="wp-link-text" href="toolkits.html">Toolkits</a>
-        <span class="site-footer__sep" aria-hidden="true">·</span>
-        <a class="wp-link-text" href="mailto:chandan004sharma@gmail.com">Email</a>
-      </nav>
-    </div>
-  </footer>
+  <script src="assets/revamp-step3.js?v=1" defer></script>
+  <script src="assets/revamp-paper.js?v=1" defer></script>
+  <script src="assets/revamp-warp.js?v=1" defer></script>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>

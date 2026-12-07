@@ -38,7 +38,7 @@
       {
         "name": "Toolkit review loop",
         "body": "Registry + education rubric + Hermes cron hygiene.",
-        "href": "toolkits/toolkit-review-loop.html"
+        "href": "toolkits.html"
       }
     ]
   },
@@ -96,22 +96,6 @@
     "description": "What collaborators say about working together.",
     "href": "about.html",
     "cta": "Read more",
-    "quotes": [
-      {
-        "quote": "Chandan's design perception is well ahead of what I could imagine as a business leader. I like his approach very much.",
-        "name": "Spencer W.",
-        "designation": "Fortune 100 VP-Product"
-      },
-      {
-        "quote": "Chandan is great at baking user voice into product solutions which ultimately create delightful users",
-        "name": "Prachi",
-        "designation": "Head of UX, Byju's"
-      },
-      {
-        "quote": "I have worked on multiple projects with Chandan and I often been impressed by his ability to present his findings back in an nstructive way that provides thoughtful guidance.",
-        "name": "Co-worker",
-        "designation": "Byju's"
-      }
-    ]
+    "quotes": []
   }
 }

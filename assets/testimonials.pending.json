@@ -1,0 +1,23 @@
+{
+  "note": "Not loaded by any page. Restore only after permission is confirmed. Spencer W. used a generated Dicebear avatar and is unpublished. Prachi and Co-worker were in the same bento data file and are also held here. The placeholder 'Real Name, Role, Company' lived on main's older homepage and is not republished.",
+  "quotes": [
+    {
+      "quote": "Chandan's design perception is well ahead of what I could imagine as a business leader. I like his approach very much.",
+      "name": "Spencer W.",
+      "designation": "Fortune 100 VP-Product",
+      "status": "permission unconfirmed — do not publish"
+    },
+    {
+      "quote": "Chandan is great at baking user voice into product solutions which ultimately create delightful users",
+      "name": "Prachi",
+      "designation": "Head of UX, Byju's",
+      "status": "held with the bento; confirm before publishing"
+    },
+    {
+      "quote": "I have worked on multiple projects with Chandan and I often been impressed by his ability to present his findings back in an nstructive way that provides thoughtful guidance.",
+      "name": "Co-worker",
+      "designation": "Byju's",
+      "status": "held with the bento; confirm before publishing"
+    }
+  ]
+}
