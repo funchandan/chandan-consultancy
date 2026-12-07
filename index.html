@@ -99,7 +99,7 @@
     }
   </script>
 </head>
-<body class="home-page home-page--product" data-wp-motion="lenis-root" data-wp-motion-profile="portfolio-default">
+<body class="home-page home-page--product" data-wp-motion="lenis-root glass-scroll dot-grid bg-grid-after-hero blue-pointer" data-wp-motion-profile="portfolio-default">
   <a class="revamp-skip" href="#main">Skip to content</a>
   <div class="bg-grid-after-hero" id="bg-grid-after-hero" data-bg-grid-after-hero aria-hidden="true"></div>
   <div class="wp-motion-sentinels" hidden aria-hidden="true"></div>
@@ -218,27 +218,36 @@
   </header>
   <!-- nav-pill:end -->
 
-  <main id="main" tabindex="-1">
-    <section class="revamp-hero" id="hero" aria-labelledby="statement-title">
-      <div class="revamp-loader" data-revamp-loader aria-hidden="true">
-        <p class="revamp-loader__kicker">The words fall. The work stays.</p>
-        <ul class="revamp-loader__words">
-          <li>Copilot</li>
-          <li>Seamless</li>
-          <li>Agentic</li>
-          <li>Delight</li>
-          <li>North star</li>
-          <li>Personalization</li>
-          <li>Synergy</li>
-          <li>Autonomous</li>
-          <li>Magic</li>
-          <li>10x</li>
+  <main id="main" tabindex="-1" data-wp-motion="journey section-depth scroll-depth edge-blur-handoff">
+    <section class="statement-viewport journey-act revamp-hero" id="hero" data-wp-motion="hero-retrogrid-morph" data-revamp-warp aria-labelledby="statement-title">
+      <div class="statement-viewport__canvas">
+        <div class="wp-hero-retrogrid" aria-hidden="true">
+          <div class="wp-hero-retrogrid__projection">
+            <div class="wp-hero-retrogrid__plane">
+              <div class="wp-hero-retrogrid__lines"></div>
+            </div>
+          </div>
+          <div class="wp-hero-retrogrid__fade"></div>
+          <div class="wp-hero-light-rays" data-hero-light-rays aria-hidden="true">
+            <div class="wp-hero-light-rays__inner">
+              <div class="wp-hero-light-rays__glow wp-hero-light-rays__glow--a"></div>
+              <div class="wp-hero-light-rays__glow wp-hero-light-rays__glow--b"></div>
+              <div class="wp-hero-light-rays__ray"></div>
+              <div class="wp-hero-light-rays__ray"></div>
+              <div class="wp-hero-light-rays__ray"></div>
+              <div class="wp-hero-light-rays__ray"></div>
+              <div class="wp-hero-light-rays__ray"></div>
+            </div>
+          </div>
+        </div>
+        <ul class="revamp-fall" aria-hidden="true">
+          <li>Copilot</li><li>Seamless</li><li>Agentic</li><li>Delight</li><li>North star</li><li>Synergy</li><li>Autonomous</li><li>Magic</li>
         </ul>
-      </div>
-      <div class="shell revamp-hero__inner">
-        <p class="revamp-kicker">UX lead</p>
-        <h1 id="statement-title">AI people can trust. Learning that sticks.</h1>
-        <p class="revamp-lede">I design the moment a person decides whether to trust an AI, and the learning that makes the next decision easier. From Teach For India classrooms to field service and hospital logistics.</p>
+        <div class="statement-viewport__inner shell revamp-hero__stage">
+        <p class="revamp-kicker">UX lead · classrooms to enterprise AI</p>
+        <h1 id="statement-title" class="statement-viewport__display">AI people can trust.</h1>
+        <p class="statement-viewport__lead">Learning that sticks.</p>
+        <p class="revamp-hero__sub">I design the moment a person decides whether to trust an AI, from Teach For India classrooms to field service and hospital logistics.</p>
         <a class="revamp-cta" href="#work">See the work</a>
         <div class="revamp-glass">
           <p class="revamp-glass__label">Locked to the work</p>
@@ -265,6 +274,11 @@
             </div>
           </dl>
         </div>
+        </div>
+        <a class="statement-viewport__scroll-cue" href="#try-it" aria-label="Scroll to try it">
+          <span>Scroll</span>
+          <span class="statement-viewport__scroll-cue-icon" aria-hidden="true"></span>
+        </a>
       </div>
     </section>
 

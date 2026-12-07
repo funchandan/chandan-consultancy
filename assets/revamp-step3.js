@@ -274,6 +274,22 @@
     }
   }
 
+  function bootFooter() {
+    var panel = document.querySelector(".revamp-reveal__panel");
+    if (!panel || reduced || !window.gsap || !window.ScrollTrigger) return;
+    window.gsap.registerPlugin(window.ScrollTrigger);
+    window.gsap.from(panel, {
+      y: 72,
+      ease: "none",
+      scrollTrigger: {
+        trigger: ".revamp-reveal",
+        start: "top 95%",
+        end: "top 45%",
+        scrub: true,
+      },
+    });
+  }
+
   function bootPaperFaces() {
     if (reduced) return;
     document.querySelectorAll(".revamp-dock__card").forEach(function (card) {
@@ -301,6 +317,7 @@
     bootSwapFlag();
     bootReadBar();
     bootPaperFaces();
+    bootFooter();
     window.setTimeout(function () {
       if (window.ScrollTrigger) window.ScrollTrigger.refresh();
     }, 400);
