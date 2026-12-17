@@ -2,3 +2,6 @@
 
 # Vapi public key + assistant id (never commit)
 assets/_mira-config.js
+
+node_modules/
+package-lock.json
