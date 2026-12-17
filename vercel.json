@@ -1,6 +1,37 @@
 {
   "redirects": [
     { "source": "/share/work.html", "destination": "/", "permanent": false },
-    { "source": "/share/(.*)", "destination": "/$1", "permanent": false }
+    { "source": "/share/(.*)", "destination": "/$1", "permanent": false },
+    { "source": "/about.html", "destination": "/#about", "permanent": true },
+    { "source": "/work.html", "destination": "/#work", "permanent": true },
+    { "source": "/services.html", "destination": "/#capabilities", "permanent": true },
+    { "source": "/for-enterprise.html", "destination": "/#who", "permanent": true },
+    { "source": "/consulting.html", "destination": "/#who", "permanent": true },
+    { "source": "/brand-guidelines.html", "destination": "/", "permanent": true },
+    { "source": "/case-study.html", "destination": "/case-studies/stryker-field-logistics.html", "permanent": true },
+    { "source": "/case-study-1.html", "destination": "/#work", "permanent": true },
+    { "source": "/case-study-2.html", "destination": "/case-studies/hp-field-service-ai.html", "permanent": true },
+    { "source": "/case-study-3.html", "destination": "/#work", "permanent": true },
+    { "source": "/case-study-byjus-scale.html", "destination": "/case-studies/points-marketplace-foundational.html", "permanent": true },
+    { "source": "/cv", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false },
+    { "source": "/cv/index.html", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false },
+    { "source": "/cv/cv-design.html", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false },
+    { "source": "/cv/cv-pm.html", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false },
+    { "source": "/cv/cv-uxhead.html", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false },
+    { "source": "/cv/pdf/cv-pm.pdf", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": true },
+    { "source": "/cv/pdf/cv-uxhead.pdf", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": true },
+    { "source": "/cv/pdf/cv-design.pdf", "destination": "/cv/pdf/Chandan_Sharma_CV.pdf", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "missing": [
+        { "type": "host", "value": "chandandesigns.vercel.app" },
+        { "type": "host", "value": "chandan-consultancy.vercel.app" }
+      ],
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
   ]
 }
