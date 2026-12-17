@@ -952,6 +952,35 @@ html.is-motion .reveal.is-in { transform: none; transition: transform 700ms var(
   .scroll-pill { display: none !important; }
 }
 
+.tx {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(520px 420px at 30% 40%, rgba(47, 111, 237, 0.55), transparent 70%),
+    radial-gradient(480px 380px at 72% 60%, rgba(90, 70, 160, 0.45), transparent 68%),
+    #12141c;
+  opacity: 0;
+  pointer-events: none;
+}
+.tx[hidden] { display: none !important; }
+.tx.is-in, html.is-tx .tx { opacity: 1; }
+.tx, html.is-tx-out .tx { transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1); }
+html.is-tx-out .tx { opacity: 0; }
+.tx__title {
+  margin: 0;
+  max-width: 16ch;
+  text-align: center;
+  color: #f4f1ea;
+  font-size: clamp(2rem, 6vw, 4.4rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.96;
+}
+
 @media (forced-colors: active) {
   .btn, .nav__brand, .nav__links a, .nav__cta, .choice, .pcard, .wcard {
     border: 1px solid ButtonText;

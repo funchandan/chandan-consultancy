@@ -111,6 +111,7 @@
       autoRaf: false,
       stopInertiaOnNavigate: true
     });
+    window.__lenis = lenis;
     lenis.on("scroll", function () {
       if (window.ScrollTrigger) window.ScrollTrigger.update();
     });
@@ -1160,12 +1161,16 @@
   }
 
   function start() {
-    var needMotionLibs = !reduce && desktopQ.matches && !window.gsap;
-    var ready = needMotionLibs
-      ? loadScript("/assets/g/vendor-gsap-3.12.7.min.js")
-          .then(function () { return loadScript("/assets/g/vendor-scrolltrigger-3.12.7.min.js"); })
-          .then(function () { return loadScript("/assets/g/vendor-lenis-1.1.18.min.js"); })
-      : Promise.resolve(true);
+    var home = document.body.getAttribute("data-page") === "home";
+    var desktopMotion = !reduce && desktopQ.matches;
+    var ready = Promise.resolve(true);
+    if (home && desktopMotion && !window.gsap) {
+      ready = loadScript("/assets/g/vendor-gsap-3.12.7.min.js")
+        .then(function () { return loadScript("/assets/g/vendor-scrolltrigger-3.12.7.min.js"); })
+        .then(function () { return loadScript("/assets/g/vendor-lenis-1.1.18.min.js"); });
+    } else if (!home && desktopMotion && !window.Lenis) {
+      ready = loadScript("/assets/g/vendor-lenis-1.1.18.min.js");
+    }
     ready.then(bootMotion);
   }
 
@@ -1193,4 +1198,37 @@
   bootLoader(start);
 
   reduceQ.addEventListener("change", function () { window.location.reload(); });
+
+  document.addEventListener("click", function (event) {
+    if (reduceQ.matches) return;
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var a = event.target.closest("a[href]");
+    if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
+    var url;
+    try { url = new URL(a.href, location.href); } catch (err) { return; }
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname && url.hash) return;
+    var path = url.pathname;
+    var story = /\/case-studies\/[^/]+\.html$/.test(path) || /\/about\/?$/.test(path);
+    var home = path === "/" || /\/index\.html$/.test(path);
+    var here = /\/case-studies\/[^/]+\.html$/.test(location.pathname) || /\/about\/?$/.test(location.pathname);
+    if (!story && !(home && here)) return;
+    event.preventDefault();
+    var titles = {
+      "hp-field-service-ai.html": "How do we help field technicians act faster with AI they can trust?",
+      "stryker-field-logistics.html": "How do field reps run robotic surgery logistics inside the hospital?",
+      "points-marketplace-foundational.html": "What should a loyalty program look like for young learners?"
+    };
+    var file = path.split("/").pop();
+    var title = a.getAttribute("data-tx") || titles[file] || (/\/about\/?$/.test(path) ? "Teacher first. Then scale. Then stakes." : "AI people can trust.");
+    try { sessionStorage.setItem("cs-tx", title); } catch (err) {}
+    var wash = document.createElement("div");
+    wash.className = "tx";
+    wash.setAttribute("aria-hidden", "true");
+    wash.innerHTML = '<p class="tx__title"></p>';
+    wash.querySelector(".tx__title").textContent = title;
+    document.body.appendChild(wash);
+    requestAnimationFrame(function () { wash.classList.add("is-in"); });
+    window.setTimeout(function () { location.href = url.href; }, 700);
+  });
 })();

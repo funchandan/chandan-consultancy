@@ -16,16 +16,25 @@
   <meta name="twitter:description" content="Enterprise field-service UX for AI-assisted diagnosis, parts ordering, and first-time resolution on the truck." />
   <meta name="twitter:image" content="https://chandandesigns.vercel.app/assets/g/media/og.jpg" />
   <link rel="icon" href="../assets/g/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../assets/g/site.99a092b5.css" />
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preload" href="../assets/g/fonts/instrument-sans-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="../assets/g/media/hp-field-service-ai-hero-ticker-diagnosis-ai.webp" />
+  <link rel="stylesheet" href="../assets/g/site.a7ed5558.css" />
+  <link rel="stylesheet" href="../assets/g/case.eb777fb8.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      window.setTimeout(function () { document.documentElement.classList.add("cs-ready"); }, 1200);
+    })();
+  </script>
 </head>
 <body data-page="case">
+  <div class="cs-atmo" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav" data-state="compact">
     <a class="nav__brand" href="../index.html">Chandan Sharma</a>
     <ul class="nav__links">
       <li><a href="../index.html#work">Work</a></li>
-      <li><a href="../index.html#about">About</a></li>
+      <li><a href="/about">About</a></li>
       <li><a href="../index.html#method">How I work</a></li>
       <li><a href="../index.html#faq">FAQ</a></li>
     </ul>
@@ -36,57 +45,38 @@
     <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
     <div id="nav-panel" class="nav__panel" data-lenis-prevent>
       <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
+      <a href="/about">About</a>
       <a href="../index.html#method">How I work</a>
       <a href="../index.html#faq">FAQ</a>
       <a href="../cv/pdf/Chandan_Sharma_CV.pdf">Download CV (PDF)</a>
       <button type="button" data-open-drawer>Work with me</button>
     </div>
   </header>
-  <main id="main" class="case-page">
-    <article class="wrap">
-      
-<p class="eyebrow">Case study</p>
-<p><a href="../index.html#work">Back to work</a></p>
-<h1>How do we help field technicians act faster with AI they can trust?</h1>
-<p>Technicians in pilot reviews paused between AI diagnosis and parts ordering. I mapped the diagnosis-to-parts journey, designed AI state and override patterns in Figma, and validated flows with field pilots. I handed off React Native specs so the next step on the truck stayed clear and defensible.</p>
-<p class="muted">Product · HP Field Service. HP field technicians diagnose devices on site, talk with customers, and order parts under SLA pressure. The mobile experience spans unstable connectivity, parts accuracy, and explainable AI suggestions on the truck.</p>
-<dl class="meta">
-  <div><dt>Platform</dt><dd>Enterprise mobile · field service · React Native</dd></div>
-  <div><dt>Role</dt><dd>User Experience Lead</dd></div>
-  <div><dt>Stakeholders</dt><dd>Product · CXO · Engineering</dd></div>
-  <div><dt>Duration</dt><dd>8 weeks</dd></div>
-</dl>
-<h2>Problem <span class="muted">Commit latency on the truck</span></h2>
-<p>Technicians paused between AI-assisted diagnosis and parts ordering. They had ranked suggestions but no single next step they could explain to the customer or defend to dispatch before scan-and-confirm.</p>
-<h2>Approach <span class="muted">One path they can trust</span></h2>
-<p>I mapped the diagnosis-to-parts journey and designed one next-best action with explicit alternates, plain-language rationale on every suggestion, and override without penalty. Diagnosis context carries into parts without re-entry, and live, partial, and offline states are first-class so technicians know what is safe to act on.</p>
-<h2>Outcome <span class="muted">Diagnosis to parts in one thread</span></h2>
-<p>Technicians could state why a part was suggested and change it without losing context. That removed the hesitation we saw when AI output and parts flow lived in separate mental models.</p>
-<h2>Impact</h2>
-<div class="impact-row">
-  <article><strong>−4</strong><p>Taps to parts commit. Fewer steps from diagnosis to scan-and-confirm versus a ranked-list baseline in pilot replay.</p></article>
-  <article><strong>3</strong><p>AI states defined. Live, partial, and offline patterns with override on every suggestion.</p></article>
-  <article><strong>12</strong><p>Field sessions. Moderated technician walkthroughs in stable, ambiguous, and offline contexts.</p></article>
-</div>
-<p>From the CV: technicians now arrive with the right parts, saving 1–2 visits and 3–4 days of post-sales service time.</p>
-<h2>What the work had to do</h2>
-<p>Help technicians commit to the right diagnosis and parts path faster, with AI they can explain to the customer. Success meant less time between seeing signals and taking an action they could defend, not longer recommendation lists.</p>
-<p>Field walkthroughs favored sequence over volume. Verify-first beats long ranked lists. Override paths must feel safe, not punitive. One next-best action with explicit alternates. Scan-and-confirm parts. Plain-language rationale. First-class loading, offline, and error states.</p>
-<h2>Evidence</h2>
-<div class="gallery">
-  <figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-diagnosis-ai.webp" width="390" height="844" alt="Diagnosis screen: one next action a technician can explain." /><figcaption>Diagnosis, with a next action rather than a ranked list.</figcaption></figure>
-  <figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-parts-flow.webp" width="390" height="844" alt="Parts flow carrying diagnosis context into the order." /><figcaption>Parts flow. Context carries into the order.</figcaption></figure>
-  <figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-landing.webp" width="390" height="844" alt="Landing screen for the HP field-service flow." /><figcaption>Landing into the visit.</figcaption></figure>
-  <figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-handoff.webp" width="514" height="371" alt="Handoff diagram from gateway to diagnosis." /><figcaption>Handoff shape: gateway into diagnosis.</figcaption></figure>
-</div>
-<h2>Take this with you</h2>
-<p>Trust-calibration checklist. Three questions before a technician acts: is the model live, can they override it, and will the part be on the truck?</p>
-<p><a href="../index.html#tool-trust">Open the tool</a></p>
-<p><a href="stryker-field-logistics.html">Next case · Stryker field logistics</a></p>
-<p><button class="btn" type="button" data-open-drawer>Work with me</button></p>
-
-    </article>
+  <div class="cs-progress" aria-hidden="true"><span></span></div>
+  <main id="main" class="cs">
+    <section class="cs-hero" id="overview" tabindex="-1">
+      <div class="cs-hero__copy">
+        <p class="cs-back"><a href="../index.html#work">Back to work</a></p>
+        <p class="cs-kicker">02 / 03</p>
+        <h1 id="case-title"><span class="mask"><span class="line">How do we help field technicians</span></span><span class="mask"><span class="line">act faster with AI they can trust?</span></span></h1>
+        <p>Technicians in pilot reviews paused between AI diagnosis and parts ordering. I mapped the diagnosis-to-parts journey, designed AI state and override patterns in Figma, and validated flows with field pilots. I handed off React Native specs so the next step on the truck stayed clear and defensible.</p>
+        <p class="muted">Product · HP Field Service. HP field technicians diagnose devices on site, talk with customers, and order parts under SLA pressure. The mobile experience spans unstable connectivity, parts accuracy, and explainable AI suggestions on the truck.</p>
+      </div>
+      <figure class="cs-hero__visual"><img src="../assets/g/media/hp-field-service-ai-hero-ticker-diagnosis-ai.webp" width="390" height="844" alt="Diagnosis screen: one next action a technician can explain." /></figure>
+    </section>
+    <dl class="cs-meta"><div><dt>Platform</dt><dd>Enterprise mobile · field service · React Native</dd></div><div><dt>Role</dt><dd>User Experience Lead</dd></div><div><dt>Stakeholders</dt><dd>Product · CXO · Engineering</dd></div><div><dt>Duration</dt><dd>8 weeks</dd></div></dl>
+    <nav class="cs-index" aria-label="On this page"><a href="#overview">Overview</a><a href="#problem">Problem</a><a href="#approach">Approach</a><a href="#outcome">Outcome</a><a href="#impact">Impact</a><a href="#details">Details</a><a href="#evidence">Evidence</a><a href="#takeaway">Takeaway</a><span class="cs-index__bar"></span></nav>
+    <section class="cs-panel" id="problem" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">01</p><h2 id="problem-title"><span>Problem</span>Commit latency on the truck</h2><p>Technicians paused between AI-assisted diagnosis and parts ordering. They had ranked suggestions but no single next step they could explain to the customer or defend to dispatch before scan-and-confirm.</p></div><figure class="cs-rise"><img src="../assets/g/media/hp-field-service-ai-hero-ticker-parts-flow.webp" width="390" height="844" alt="Parts flow carrying diagnosis context into the order." loading="lazy" /></figure></section><section class="cs-panel cs-panel--flip" id="approach" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">02</p><h2 id="approach-title"><span>Approach</span>One path they can trust</h2><p>I mapped the diagnosis-to-parts journey and designed one next-best action with explicit alternates, plain-language rationale on every suggestion, and override without penalty. Diagnosis context carries into parts without re-entry, and live, partial, and offline states are first-class so technicians know what is safe to act on.</p></div><figure class="cs-rise"><img src="../assets/g/media/hp-field-service-ai-hero-ticker-landing.webp" width="390" height="844" alt="Landing screen for the HP field-service flow." loading="lazy" /></figure></section><section class="cs-panel" id="outcome" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">03</p><h2 id="outcome-title"><span>Outcome</span>Diagnosis to parts in one thread</h2><p>Technicians could state why a part was suggested and change it without losing context. That removed the hesitation we saw when AI output and parts flow lived in separate mental models.</p></div></section>
+    <section class="cs-impact" id="impact" tabindex="-1"><h2 id="impact-title">Impact</h2><article><strong data-count="-4" data-final="−4">−4</strong><p>Taps to parts commit. Fewer steps from diagnosis to scan-and-confirm versus a ranked-list baseline in pilot replay.</p></article><article><strong data-count="3" data-final="3">3</strong><p>AI states defined. Live, partial, and offline patterns with override on every suggestion.</p></article><article><strong data-count="12" data-final="12">12</strong><p>Field sessions. Moderated technician walkthroughs in stable, ambiguous, and offline contexts.</p></article><p class="cv-line">From the CV: technicians now arrive with the right parts, saving 1–2 visits and 3–4 days of post-sales service time.</p></section>
+    <section class="cs-block" id="details" tabindex="-1"><h2 id="details-title">What the work had to do</h2><p>Help technicians commit to the right diagnosis and parts path faster, with AI they can explain to the customer. Success meant less time between seeing signals and taking an action they could defend, not longer recommendation lists.</p><ul class="cs-rows"><li>Field walkthroughs favored sequence over volume.</li><li>Verify-first beats long ranked lists.</li><li>Override paths must feel safe, not punitive.</li><li>One next-best action with explicit alternates.</li><li>Scan-and-confirm parts. Plain-language rationale.</li><li>First-class loading, offline, and error states.</li></ul></section>
+    <section class="cs-block" id="evidence" tabindex="-1"><h2 id="evidence-title">Evidence</h2><p class="cs-gal__pos" aria-live="polite">1 / 4</p>
+      <div class="cs-gal-wrap"><div class="cs-gal" tabindex="0" aria-label="Evidence screens. Swipe sideways to see each one."><figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-diagnosis-ai.webp" width="390" height="844" alt="Diagnosis screen: one next action a technician can explain." loading="lazy" /><figcaption>Diagnosis, with a next action rather than a ranked list.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: Diagnosis, with a next action rather than a ranked list.">Zoom</button></figure><figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-parts-flow.webp" width="390" height="844" alt="Parts flow carrying diagnosis context into the order." loading="lazy" /><figcaption>Parts flow. Context carries into the order.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: Parts flow. Context carries into the order.">Zoom</button></figure><figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-landing.webp" width="390" height="844" alt="Landing screen for the HP field-service flow." loading="lazy" /><figcaption>Landing into the visit.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: Landing into the visit.">Zoom</button></figure><figure><img src="../assets/g/media/hp-field-service-ai-hero-ticker-handoff.webp" width="514" height="371" alt="Handoff diagram from gateway to diagnosis." loading="lazy" /><figcaption>Handoff shape: gateway into diagnosis.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: Handoff shape: gateway into diagnosis.">Zoom</button></figure></div></div>
+      <dialog class="cs-light" aria-labelledby="cs-light-cap"><button type="button" class="cs-light__x">Close</button><img alt="" /><p id="cs-light-cap"></p></dialog></section>
+    <section class="cs-take" id="takeaway" tabindex="-1"><h2 id="take-title">Take this with you</h2><p><strong>Trust-calibration checklist.</strong> Three questions before a technician acts: is the model live, can they override it, and will the part be on the truck?</p><p><a href="../index.html#tool-trust">Open the tool</a></p></section>
+    <a class="cs-next" href="stryker-field-logistics.html" data-tx="How do field reps run robotic surgery logistics inside the hospital?"><p class="mono">Next case · 01 / 03</p><p class="cs-next__title">How do field reps run robotic surgery logistics inside the hospital?</p><p>One mobile thread from arrive through close.</p><span class="cs-next__arrow" aria-hidden="true">→</span></a>
   </main>
   <footer class="site-footer">
     <div class="wrap">
@@ -102,18 +92,15 @@
       <p class="wordmark" data-text="Chandan Sharma">Chandan Sharma</p>
     </div>
   </footer>
+  <div class="tx" id="tx" hidden><p class="tx__title" id="tx-title"></p></div>
   <div id="drawer" class="drawer" hidden>
     <div class="drawer__scrim" data-close-drawer></div>
     <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title" data-lenis-prevent>
-      <div class="drawer__top">
-        <p class="mono" style="margin:0">New · Project</p>
-        <button class="icon-btn" type="button" data-close-drawer aria-label="Close">×</button>
-      </div>
+      <div class="drawer__top"><p class="mono" style="margin:0">New · Project</p><button class="icon-btn" type="button" data-close-drawer aria-label="Close">×</button></div>
       <div class="progress" aria-hidden="true"><span></span></div>
       <p class="mono" id="drawer-count">1 of 4</p>
       <h2 id="drawer-title">What brings you here?</h2>
-      <div class="step">
-        <p>Pick as many as you like.</p>
+      <div class="step"><p>Pick as many as you like.</p>
         <div class="chips-input" aria-describedby="err-engagement">
           <label><input type="checkbox" name="engagement" value="Full-time role" /> Full-time role</label>
           <label><input type="checkbox" name="engagement" value="Fractional engagement" /> Fractional engagement</label>
@@ -125,7 +112,6 @@
         <div class="drawer__nav"><span></span><button class="btn" type="button" data-next>Continue</button></div>
       </div>
       <div class="step" hidden>
-        <p class="visually-hidden" data-title="Where are you at?"></p>
         <div class="chips-input">
           <label><input type="radio" name="context" value="Hiring for a seat" /> Hiring for a seat</label>
           <label><input type="radio" name="context" value="Scoping a project" /> Scoping a project</label>
@@ -157,7 +143,21 @@
       </div>
     </div>
   </div>
-  <script src="../assets/g/site.46214b5b.js" defer></script>
+  <script>
+    (function () {
+      var t = "";
+      try { t = sessionStorage.getItem("cs-tx") || ""; } catch (e) {}
+      if (t && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var node = document.getElementById("tx-title");
+        if (node) node.textContent = t;
+        document.documentElement.classList.add("is-tx");
+        var box = document.getElementById("tx");
+        if (box) box.hidden = false;
+        try { sessionStorage.removeItem("cs-tx"); } catch (e) {}
+      }
+    })();
+  </script>
+  <script src="../assets/g/site.9a0e2619.js" defer></script>
+  <script src="../assets/g/case.76a68b4d.js" defer></script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
-</body>
-</html>
+</body></html>

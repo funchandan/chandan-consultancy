@@ -2,7 +2,7 @@
   "redirects": [
     { "source": "/share/work.html", "destination": "/", "permanent": false },
     { "source": "/share/(.*)", "destination": "/$1", "permanent": false },
-    { "source": "/about.html", "destination": "/#about", "permanent": true },
+    { "source": "/about.html", "destination": "/about", "permanent": true },
     { "source": "/work.html", "destination": "/#work", "permanent": true },
     { "source": "/services.html", "destination": "/#capabilities", "permanent": true },
     { "source": "/for-enterprise.html", "destination": "/#who", "permanent": true },

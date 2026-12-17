@@ -16,16 +16,25 @@
   <meta name="twitter:description" content="Stryker field logistics: ten beats on one mobile thread, from arrive through close." />
   <meta name="twitter:image" content="https://chandandesigns.vercel.app/assets/g/media/og.jpg" />
   <link rel="icon" href="../assets/g/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../assets/g/site.99a092b5.css" />
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preload" href="../assets/g/fonts/instrument-sans-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="../assets/g/media/stryker-field-logistics-hifi-png-beat-01-arrive.webp" />
+  <link rel="stylesheet" href="../assets/g/site.a7ed5558.css" />
+  <link rel="stylesheet" href="../assets/g/case.eb777fb8.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      window.setTimeout(function () { document.documentElement.classList.add("cs-ready"); }, 1200);
+    })();
+  </script>
 </head>
 <body data-page="case">
+  <div class="cs-atmo" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav" data-state="compact">
     <a class="nav__brand" href="../index.html">Chandan Sharma</a>
     <ul class="nav__links">
       <li><a href="../index.html#work">Work</a></li>
-      <li><a href="../index.html#about">About</a></li>
+      <li><a href="/about">About</a></li>
       <li><a href="../index.html#method">How I work</a></li>
       <li><a href="../index.html#faq">FAQ</a></li>
     </ul>
@@ -36,67 +45,49 @@
     <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
     <div id="nav-panel" class="nav__panel" data-lenis-prevent>
       <a href="../index.html#work">Work</a>
-      <a href="../index.html#about">About</a>
+      <a href="/about">About</a>
       <a href="../index.html#method">How I work</a>
       <a href="../index.html#faq">FAQ</a>
       <a href="../cv/pdf/Chandan_Sharma_CV.pdf">Download CV (PDF)</a>
       <button type="button" data-open-drawer>Work with me</button>
     </div>
   </header>
-  <main id="main" class="case-page">
-    <article class="wrap">
-      
-<p class="eyebrow">Case study</p>
-<p><a href="../index.html#work">Back to work</a></p>
-<h1>How do field reps run robotic surgery logistics inside the hospital?</h1>
-<p>Reps were juggling orders, serials, and returns across calls and spreadsheets during hospital visits. I mapped the full part lifecycle, designed one mobile thread from arrive through close, and paired wireframes with clinical ops and engineering. Serial-level tracking and surgeon preferences landed in one auditable flow.</p>
-<p class="muted">Product · Stryker (medical devices). Field representatives visit hospitals, work with surgeons, and manage the full part lifecycle: order, track, deliver, record surgical use, and return unused inventory, with preferences that persist across visits.</p>
-<dl class="meta">
-  <div><dt>Platform</dt><dd>iOS mobile · medical devices · field ops</dd></div>
-  <div><dt>Role</dt><dd>User Experience Lead</dd></div>
-  <div><dt>Stakeholders</dt><dd>Product · CXO · Engineering</dd></div>
-  <div><dt>Duration</dt><dd>8 weeks</dd></div>
-</dl>
-<h2>Problem <span class="muted">Status lives in fragments</span></h2>
-<p>Reps, surgeons, and hospital ops each held partial context. Orders, parts, deliveries, usage, and returns sat in different tools, so the next action was ambiguous under time pressure.</p>
-<h2>Approach <span class="muted">One thumb path through the visit</span></h2>
-<p>I mapped the full part lifecycle and designed one rep-primary mobile thread from arrive through close. Serial-level tracking and surgeon preferences surface at the beats where reps act, with a wireframe spec at every step for clinical ops and engineering review.</p>
-<h2>Outcome <span class="muted">One auditable visit thread</span></h2>
-<p>Order, serial, delivery, use, and return states now share one visit context instead of calls and spreadsheets. Reps see which case is active on arrival and carry that context through close. That removed the status gaps that forced ops calls mid-visit.</p>
-<h2>Impact</h2>
-<div class="impact-row">
-  <article><strong>10</strong><p>Lifecycle beats. Arrive through close in one mobile thread, aligned to hospital visit order.</p></article>
-  <article><strong>1</strong><p>Serial trace path. Order, part, delivery, use, and return tied to one visit context.</p></article>
-  <article><strong>↓</strong><p>Ops calls mid-visit. Directional drop when status lives in the app instead of a phone call and a spreadsheet. Client metrics private.</p></article>
-</div>
-<h2>The ten beats</h2>
-<ol>
-  <li><strong>Arrive.</strong> Active hospital, surgeon, and case on one screen.</li>
-  <li><strong>Preferences.</strong> Surgeon kits and sizes before the cart opens.</li>
-  <li><strong>Order.</strong> Line items tied to the visit, not a desk purchase order.</li>
-  <li><strong>Order track.</strong> Placed, confirmed, fulfilled, with owner and ETA.</li>
-  <li><strong>Part track.</strong> Serial-level status, distinct from the order rollup.</li>
-  <li><strong>Deliver.</strong> Carrier shipment and part-at-site in one beat.</li>
-  <li><strong>Use.</strong> What was consumed in surgery, with the case id.</li>
-  <li><strong>Return.</strong> Send-back in the same flow as the order.</li>
-  <li><strong>Request.</strong> New SKU intake when a catalog gap blocks the case.</li>
-  <li><strong>Close loop.</strong> Open orders, returns due, and preference updates before leaving the hospital.</li>
-</ol>
-<h2>Evidence</h2>
-<div class="gallery">
-  <figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-01-arrive.webp" width="1200" height="1200" alt="Arrive screen with the active hospital visit above the fold." /><figcaption>01 Arrive. Hospital, surgeon, and case.</figcaption></figure>
-  <figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-02-preferences.webp" width="1200" height="1200" alt="Surgeon preferences before the order is built." /><figcaption>02 Preferences, before the cart.</figcaption></figure>
-  <figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-03-order.webp" width="1200" height="1200" alt="Order screen tied to the active visit." /><figcaption>03 Order, in the visit.</figcaption></figure>
-  <figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-07-use.webp" width="1200" height="1200" alt="Surgical use recorded against the active case." /><figcaption>07 Use, recorded against the case.</figcaption></figure>
-  <figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-10-close-loop.webp" width="1200" height="1200" alt="Close-loop summary of open orders and returns." /><figcaption>10 Close loop, before the rep leaves.</figcaption></figure>
-</div>
-<h2>Take this with you</h2>
-<p>Beat map. Name the visit from arrive to close before adding another screen.</p>
-<p><a href="../index.html#tool-beats">Open the tool</a></p>
-<p><a href="points-marketplace-foundational.html">Next case · BYJU’S FutureSchool loyalty</a></p>
-<p><button class="btn" type="button" data-open-drawer>Work with me</button></p>
-
-    </article>
+  <div class="cs-progress" aria-hidden="true"><span></span></div>
+  <main id="main" class="cs">
+    <section class="cs-hero" id="overview" tabindex="-1">
+      <div class="cs-hero__copy">
+        <p class="cs-back"><a href="../index.html#work">Back to work</a></p>
+        <p class="cs-kicker">01 / 03</p>
+        <h1 id="case-title"><span class="mask"><span class="line">How do field reps run</span></span><span class="mask"><span class="line">robotic surgery logistics</span></span><span class="mask"><span class="line">inside the hospital?</span></span></h1>
+        <p>Reps were juggling orders, serials, and returns across calls and spreadsheets during hospital visits. I mapped the full part lifecycle, designed one mobile thread from arrive through close, and paired wireframes with clinical ops and engineering. Serial-level tracking and surgeon preferences landed in one auditable flow.</p>
+        <p class="muted">Product · Stryker (medical devices). Field representatives visit hospitals, work with surgeons, and manage the full part lifecycle: order, track, deliver, record surgical use, and return unused inventory, with preferences that persist across visits.</p>
+      </div>
+      <figure class="cs-hero__visual"><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-01-arrive.webp" width="1200" height="1200" alt="Arrive screen with the active hospital visit above the fold." /></figure>
+    </section>
+    <dl class="cs-meta"><div><dt>Platform</dt><dd>iOS mobile · medical devices · field ops</dd></div><div><dt>Role</dt><dd>User Experience Lead</dd></div><div><dt>Stakeholders</dt><dd>Product · CXO · Engineering</dd></div><div><dt>Duration</dt><dd>8 weeks</dd></div></dl>
+    <nav class="cs-index" aria-label="On this page"><a href="#overview">Overview</a><a href="#problem">Problem</a><a href="#approach">Approach</a><a href="#outcome">Outcome</a><a href="#impact">Impact</a><a href="#details">Details</a><a href="#evidence">Evidence</a><a href="#takeaway">Takeaway</a><span class="cs-index__bar"></span></nav>
+    <section class="cs-panel" id="problem" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">01</p><h2 id="problem-title"><span>Problem</span>Status lives in fragments</h2><p>Reps, surgeons, and hospital ops each held partial context. Orders, parts, deliveries, usage, and returns sat in different tools, so the next action was ambiguous under time pressure.</p></div><figure class="cs-rise"><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-02-preferences.webp" width="1200" height="1200" alt="Surgeon preferences before the order is built." loading="lazy" /></figure></section><section class="cs-panel cs-panel--flip" id="approach" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">02</p><h2 id="approach-title"><span>Approach</span>One thumb path through the visit</h2><p>I mapped the full part lifecycle and designed one rep-primary mobile thread from arrive through close. Serial-level tracking and surgeon preferences surface at the beats where reps act, with a wireframe spec at every step for clinical ops and engineering review.</p></div><figure class="cs-rise"><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-03-order.webp" width="1200" height="1200" alt="Order screen tied to the active visit." loading="lazy" /></figure></section><section class="cs-panel" id="outcome" tabindex="-1">
+      <div class="cs-copy cs-rise"><p class="cs-num">03</p><h2 id="outcome-title"><span>Outcome</span>One auditable visit thread</h2><p>Order, serial, delivery, use, and return states now share one visit context instead of calls and spreadsheets. Reps see which case is active on arrival and carry that context through close. That removed the status gaps that forced ops calls mid-visit.</p></div></section>
+    <section class="cs-impact" id="impact" tabindex="-1"><h2 id="impact-title">Impact</h2><article><strong data-count="10" data-final="10">10</strong><p>Lifecycle beats. Arrive through close in one mobile thread, aligned to hospital visit order.</p></article><article><strong data-count="1" data-final="1">1</strong><p>Serial trace path. Order, part, delivery, use, and return tied to one visit context.</p></article><article><strong>↓</strong><p>Ops calls mid-visit. Directional drop when status lives in the app instead of a phone call and a spreadsheet. Client metrics private.</p></article></section>
+    <section class="cs-block" id="details" tabindex="-1"><h2 id="details-title">The ten beats</h2><ol class="cs-rows">
+<li><strong>Arrive.</strong> Active hospital, surgeon, and case on one screen.</li>
+<li><strong>Preferences.</strong> Surgeon kits and sizes before the cart opens.</li>
+<li><strong>Order.</strong> Line items tied to the visit, not a desk purchase order.</li>
+<li><strong>Order track.</strong> Placed, confirmed, fulfilled, with owner and ETA.</li>
+<li><strong>Part track.</strong> Serial-level status, distinct from the order rollup.</li>
+<li><strong>Deliver.</strong> Carrier shipment and part-at-site in one beat.</li>
+<li><strong>Use.</strong> What was consumed in surgery, with the case id.</li>
+<li><strong>Return.</strong> Send-back in the same flow as the order.</li>
+<li><strong>Request.</strong> New SKU intake when a catalog gap blocks the case.</li>
+<li><strong>Close loop.</strong> Open orders, returns due, and preference updates before leaving the hospital.</li>
+</ol></section>
+    <section class="cs-block" id="evidence" tabindex="-1"><h2 id="evidence-title">Evidence</h2><p class="cs-gal__pos" aria-live="polite">1 / 5</p>
+      <div class="cs-gal-wrap"><div class="cs-gal" tabindex="0" aria-label="Evidence screens. Swipe sideways to see each one."><figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-01-arrive.webp" width="1200" height="1200" alt="Arrive screen with the active hospital visit above the fold." loading="lazy" /><figcaption>01 Arrive. Hospital, surgeon, and case.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: 01 Arrive. Hospital, surgeon, and case.">Zoom</button></figure><figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-02-preferences.webp" width="1200" height="1200" alt="Surgeon preferences before the order is built." loading="lazy" /><figcaption>02 Preferences, before the cart.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: 02 Preferences, before the cart.">Zoom</button></figure><figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-03-order.webp" width="1200" height="1200" alt="Order screen tied to the active visit." loading="lazy" /><figcaption>03 Order, in the visit.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: 03 Order, in the visit.">Zoom</button></figure><figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-07-use.webp" width="1200" height="1200" alt="Surgical use recorded against the active case." loading="lazy" /><figcaption>07 Use, recorded against the case.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: 07 Use, recorded against the case.">Zoom</button></figure><figure><img src="../assets/g/media/stryker-field-logistics-hifi-png-beat-10-close-loop.webp" width="1200" height="1200" alt="Close-loop summary of open orders and returns." loading="lazy" /><figcaption>10 Close loop, before the rep leaves.</figcaption><button type="button" class="cs-zoom" data-cursor="open" aria-label="Zoom image: 10 Close loop, before the rep leaves.">Zoom</button></figure></div></div>
+      <dialog class="cs-light" aria-labelledby="cs-light-cap"><button type="button" class="cs-light__x">Close</button><img alt="" /><p id="cs-light-cap"></p></dialog></section>
+    <section class="cs-take" id="takeaway" tabindex="-1"><h2 id="take-title">Take this with you</h2><p><strong>Beat map.</strong> Name the visit from arrive to close before adding another screen.</p><p><a href="../index.html#tool-beats">Open the tool</a></p></section>
+    <a class="cs-next" href="points-marketplace-foundational.html" data-tx="What should a loyalty program look like for young learners?"><p class="mono">Next case · 03 / 03</p><p class="cs-next__title">What should a loyalty program look like for young learners?</p><p>Two currencies became one earn-and-spend story before the shop scaled.</p><span class="cs-next__arrow" aria-hidden="true">→</span></a>
   </main>
   <footer class="site-footer">
     <div class="wrap">
@@ -112,18 +103,15 @@
       <p class="wordmark" data-text="Chandan Sharma">Chandan Sharma</p>
     </div>
   </footer>
+  <div class="tx" id="tx" hidden><p class="tx__title" id="tx-title"></p></div>
   <div id="drawer" class="drawer" hidden>
     <div class="drawer__scrim" data-close-drawer></div>
     <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title" data-lenis-prevent>
-      <div class="drawer__top">
-        <p class="mono" style="margin:0">New · Project</p>
-        <button class="icon-btn" type="button" data-close-drawer aria-label="Close">×</button>
-      </div>
+      <div class="drawer__top"><p class="mono" style="margin:0">New · Project</p><button class="icon-btn" type="button" data-close-drawer aria-label="Close">×</button></div>
       <div class="progress" aria-hidden="true"><span></span></div>
       <p class="mono" id="drawer-count">1 of 4</p>
       <h2 id="drawer-title">What brings you here?</h2>
-      <div class="step">
-        <p>Pick as many as you like.</p>
+      <div class="step"><p>Pick as many as you like.</p>
         <div class="chips-input" aria-describedby="err-engagement">
           <label><input type="checkbox" name="engagement" value="Full-time role" /> Full-time role</label>
           <label><input type="checkbox" name="engagement" value="Fractional engagement" /> Fractional engagement</label>
@@ -135,7 +123,6 @@
         <div class="drawer__nav"><span></span><button class="btn" type="button" data-next>Continue</button></div>
       </div>
       <div class="step" hidden>
-        <p class="visually-hidden" data-title="Where are you at?"></p>
         <div class="chips-input">
           <label><input type="radio" name="context" value="Hiring for a seat" /> Hiring for a seat</label>
           <label><input type="radio" name="context" value="Scoping a project" /> Scoping a project</label>
@@ -167,7 +154,21 @@
       </div>
     </div>
   </div>
-  <script src="../assets/g/site.46214b5b.js" defer></script>
+  <script>
+    (function () {
+      var t = "";
+      try { t = sessionStorage.getItem("cs-tx") || ""; } catch (e) {}
+      if (t && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var node = document.getElementById("tx-title");
+        if (node) node.textContent = t;
+        document.documentElement.classList.add("is-tx");
+        var box = document.getElementById("tx");
+        if (box) box.hidden = false;
+        try { sessionStorage.removeItem("cs-tx"); } catch (e) {}
+      }
+    })();
+  </script>
+  <script src="../assets/g/site.9a0e2619.js" defer></script>
+  <script src="../assets/g/case.76a68b4d.js" defer></script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
-</body>
-</html>
+</body></html>
