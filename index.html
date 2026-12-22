@@ -3,30 +3,29 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chandan Sharma — AI people can trust</title>
-  <meta name="description" content="Chandan Sharma designs the moment a person decides whether to trust an AI, from Teach For India classrooms to field service and hospital logistics." />
+  <title>Chandan Sharma — AI people can trust. Learning that sticks.</title>
+  <meta name="description" content="I'm Chandan Sharma: AI product and CX strategy, built in education and enterprise, with social good at the core." />
   <link rel="canonical" href="https://chandandesigns.vercel.app/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Chandan Sharma — AI people can trust" />
-  <meta property="og:description" content="UX lead. Classrooms to enterprise AI. Research that ships." />
+  <meta property="og:title" content="Chandan Sharma — AI people can trust. Learning that sticks." />
+  <meta property="og:description" content="AI product and CX strategy, built in education and enterprise, with social good at the core." />
   <meta property="og:url" content="https://chandandesigns.vercel.app/" />
   <meta property="og:image" content="https://chandandesigns.vercel.app/assets/g/media/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Chandan Sharma — AI people can trust" />
-  <meta name="twitter:description" content="UX lead. Classrooms to enterprise AI. Research that ships." />
+  <meta name="twitter:title" content="Chandan Sharma — AI people can trust. Learning that sticks." />
+  <meta name="twitter:description" content="AI product and CX strategy, built in education and enterprise, with social good at the core." />
   <meta name="twitter:image" content="https://chandandesigns.vercel.app/assets/g/media/og.jpg" />
   <link rel="icon" href="assets/g/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" href="assets/g/fonts/instrument-sans-600.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/g/fonts/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/g/fonts/oxygen-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/g/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/g/site.a7ed5558.css" />
+  <link rel="stylesheet" href="assets/g/matrix.css" />
   <script>
     (function () {
       document.documentElement.classList.add("js");
       var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      var seen = false;
-      try { seen = sessionStorage.getItem("cs-seen") === "1"; } catch (e) {}
-      if (!reduce && !seen) document.documentElement.classList.add("is-motion");
-      setTimeout(function () { document.documentElement.classList.add("is-hero-in"); }, 3200);
+      if (reduce) document.documentElement.classList.add("is-reduce");
+      document.documentElement.classList.add("is-hero-in");
     })();
   </script>
   <script type="application/ld+json">
@@ -43,17 +42,12 @@
   </script>
 </head>
 <body data-page="home">
-  <div id="loader" class="loader" hidden aria-hidden="true">
-    <div>
-      <p class="loader__mark">Chandan Sharma</p>
-      <p class="loader__count"><span id="loader-count">0</span>%</p>
-    </div>
-  </div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav" data-state="hero">
     <a class="nav__brand" href="#top">Chandan Sharma</a>
     <ul class="nav__links">
       <li><a href="#work">Work</a></li>
+      <li><a href="#tools">Knowledge bank</a></li>
       <li><a href="/about">About</a></li>
       <li><a href="#method">How I work</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -65,6 +59,7 @@
     <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
     <div id="nav-panel" class="nav__panel" data-lenis-prevent>
       <a href="#work">Work</a>
+      <a href="#tools">Knowledge bank</a>
       <a href="/about">About</a>
       <a href="#method">How I work</a>
       <a href="#faq">FAQ</a>
@@ -75,25 +70,164 @@
 
   <div class="stage">
     <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <canvas id="hero-gl" class="hero__gl" aria-hidden="true"></canvas>
-        <div class="hero__scrim" aria-hidden="true"></div>
-        <div class="hero__grid" aria-hidden="true"></div>
-        <div class="hero__content">
-          <p class="eyebrow rise">UX lead · classrooms to enterprise AI</p>
-          <h1 id="hero-title">
-            <span class="mask"><span class="line">AI people can trust.</span></span>
-            <span class="mask"><span class="line line--dim">Learning that sticks.</span></span>
-          </h1>
-          <p class="hero__sub rise">I design the moment a person decides whether to trust an AI, from Teach For India classrooms to field service and hospital logistics.</p>
-          <div class="cluster rise delay">
-            <a class="btn" href="#work" data-cursor="action">See the work</a>
-            <a class="btn-ghost" href="cv/pdf/Chandan_Sharma_CV.pdf" data-cursor="action">Download CV (PDF)</a>
+      <div class="matrix-band" id="matrix-band">
+        <canvas id="matrix-rain" class="matrix-rain" aria-hidden="true"></canvas>
+        <div id="matrix-shell">
+          <div class="matrix-shell__glass">
+            <section class="hero matrix-hero" id="top" aria-labelledby="hero-title">
+              <div class="hero__content">
+                <p class="eyebrow">AI product and CX strategy</p>
+                <div class="buzz-layer" aria-hidden="true">
+                  <span class="buzz" data-buzz>Customer Experience</span>
+                  <span class="buzz" data-buzz>Concept Validation</span>
+                  <span class="buzz" data-buzz>User Acquisition</span>
+                  <span class="buzz" data-buzz>Systems Building</span>
+                  <span class="buzz" data-buzz>Systems Design</span>
+                </div>
+                <h1 id="hero-title">AI people can trust. Learning that sticks.</h1>
+                <p class="hero__sub">I'm Chandan Sharma: AI product and CX strategy, built in education and enterprise, with social good at the core.</p>
+                <div class="proof-grid">
+                  <article class="proof-cell" data-proof-cell>
+                    <p class="proof-cell__word" data-proof-word>Customer Experience</p>
+                    <p class="proof-cell__figure">23M+</p>
+                    <p class="proof-cell__label">Learners on the BYJU’S loyalty platform. Platform scale, not a personal result.</p>
+                  </article>
+                  <article class="proof-cell" data-proof-cell>
+                    <p class="proof-cell__word" data-proof-word>Concept Validation</p>
+                    <p class="proof-cell__figure">0→150,000+</p>
+                    <p class="proof-cell__label">Create with Math paying users, from zero, in one year.</p>
+                  </article>
+                  <article class="proof-cell" data-proof-cell>
+                    <p class="proof-cell__word" data-proof-word>User Acquisition</p>
+                    <p class="proof-cell__figure">8-person · 8 countries</p>
+                    <p class="proof-cell__label">The insights team across APAC and North America.</p>
+                  </article>
+                  <article class="proof-cell" data-proof-cell>
+                    <p class="proof-cell__word" data-proof-word>Systems Building</p>
+                    <p class="proof-cell__figure">18→80+</p>
+                    <p class="proof-cell__label">ScrapLabs partner schools.</p>
+                  </article>
+                  <article class="proof-cell" data-proof-cell>
+                    <p class="proof-cell__word" data-proof-word>Systems Design</p>
+                    <p class="proof-cell__figure">3</p>
+                    <p class="proof-cell__label">AI states in HP field service: live, partial, and offline.</p>
+                  </article>
+                  <div class="proof-cta">
+                    <a class="btn-signal" href="case-studies/hp-field-service-ai.html" data-cursor="action">See how trust gets designed</a>
+                    <a class="btn-text" href="#tools">Open the knowledge bank</a>
+                  </div>
+                </div>
+                <div class="hero-controls">
+                  <button type="button" id="hero-skip" hidden>Skip</button>
+                  <button type="button" id="hero-replay" hidden>Replay</button>
+                </div>
+              </div>
+            </section>
+
+            <section class="dock" id="tools" aria-labelledby="tools-title" data-kb-dock>
+              <div class="dock__head">
+                <p class="eyebrow">AI Knowledge Bank</p>
+                <h2 id="tools-title">From buzzword to working practice.</h2>
+                <p class="dock__lede">Learn it by doing, and keep the tool.</p>
+              </div>
+              <ul class="proof-chips" aria-label="Proof figures">
+                <li class="proof-chip"><strong>23M+</strong> platform scale</li>
+                <li class="proof-chip"><strong>0→150,000+</strong> Create with Math</li>
+                <li class="proof-chip"><strong>8 × 8</strong> team and countries</li>
+                <li class="proof-chip"><strong>18→80+</strong> ScrapLabs schools</li>
+                <li class="proof-chip"><strong>3</strong> HP AI states</li>
+              </ul>
+              <div class="cmd">
+                <label class="visually-hidden" for="kb-filter">Filter by outcome, level or artefact</label>
+                <input id="kb-filter" type="search" placeholder="Filter by outcome, level or artefact" autocomplete="off" />
+                <div class="cmd__meta">
+                  <span>⌘K / Ctrl+K</span>
+                  <p id="kb-count" aria-live="polite">8 matches</p>
+                </div>
+                <div class="filters" role="group" aria-label="Tracks">
+                  <button type="button" data-track-filter="all" aria-pressed="true">All</button>
+                  <button type="button" data-track-filter="trust" aria-pressed="false">Trust and learning</button>
+                  <button type="button" data-track-filter="design" aria-pressed="false">Design with evidence</button>
+                  <button type="button" data-track-filter="builder" aria-pressed="false">Builder's bench</button>
+                </div>
+              </div>
+              <p id="kb-live" class="visually-hidden" aria-live="polite"></p>
+              <div class="dock-grid">
+                <article class="kb-card" data-kb-card data-default="1" data-track="trust" data-kb-text="audit ai feature live partial offline checklist practitioner hp trust">
+                  <h3>Audit an AI feature for live, partial and offline states</h3>
+                  <dl><dt>Time</dt><dd>~20 min, to validate</dd><dt>Artefact</dt><dd>Checklist and AI-state table</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: HP field service.</p>
+                  <div class="kb-card__more"><p>Prerequisite: one AI-assisted flow or its screens. Why it matters: technicians need to know what the model is doing before they commit a part.</p><p><a href="toolkits/trust-calibration.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/trust-calibration/checklist.md" download data-download data-label="Download checklist">Download checklist</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="trust" data-kb-text="earn spend test script practitioner byju loyalty">
+                  <h3>Test whether a user can name their next spend action</h3>
+                  <dl><dt>Time</dt><dd>~30 min, to validate</dd><dt>Artefact</dt><dd>Test script, scoring sheet, quote-to-frame template</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Education: BYJU’S loyalty.</p>
+                  <div class="kb-card__more"><p>Prerequisite: a prototype or screens that show a balance. Why it matters: learners need one earn-and-spend story.</p><p><a href="toolkits/earn-and-spend.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/earn-and-spend/test-script.md" download data-download data-label="Download test script">Download test script</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="trust" data-kb-text="beat map workflow stryker practitioner template">
+                  <h3>Turn a scattered workflow into one thread of beats</h3>
+                  <dl><dt>Time</dt><dd>~30 min, to validate</dd><dt>Artefact</dt><dd>Beat-map template</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: Stryker field reps.</p>
+                  <div class="kb-card__more"><p>Prerequisite: a workflow you can describe end to end.</p><p><a href="toolkits/beat-map.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/beat-map/beat-map-template.md" download data-download data-label="Download template">Download template</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="trust" data-kb-text="outcome mapper foundations teach for india scraplabs canvas">
+                  <h3>Turn a feature or lesson into outcome, activity and evidence</h3>
+                  <dl><dt>Time</dt><dd>~20 min, to validate</dd><dt>Artefact</dt><dd>Outcome-to-evidence canvas</dd><dt>Level</dt><dd><span class="level">Foundations</span></dd></dl>
+                  <p class="kb-card__impact">Education: Teach For India, ScrapLabs, Create with Math.</p>
+                  <div class="kb-card__more"><p>Prerequisite: a product or lesson idea.</p><p><a href="toolkits/outcome-mapper.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/outcome-mapper/canvas.md" download data-download data-label="Download canvas">Download canvas</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="design" data-kb-text="score design rubric practitioner checklist">
+                  <h3>Score a design against a rubric before anyone else sees it</h3>
+                  <dl><dt>Time</dt><dd>~30 min setup</dd><dt>Artefact</dt><dd>Design standards rubric, pre-review checklist</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: checked before it ships.</p>
+                  <div class="kb-card__more"><p>Prerequisite: a component list or design-system reference.</p><p><a href="toolkits/score-design-before-review.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/score-design-before-review/design-standards-rubric.md" download data-download data-label="Download rubric">Download rubric</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="design" data-kb-text="research design pass bar systems rubric">
+                  <h3>Hold research and design to one pass bar</h3>
+                  <dl><dt>Time</dt><dd>~90 min first setup</dd><dt>Artefact</dt><dd>Path convention, rubrics, checklist, agent prompt</dd><dt>Level</dt><dd><span class="level">Systems</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: an evidence standard.</p>
+                  <div class="kb-card__more"><p>Prerequisite: research and design artefacts to score.</p><p><a href="toolkits/score-research-and-design-loop.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/score-research-and-design-loop/rd-review-checklist.md" download data-download data-label="Download checklist">Download checklist</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="design" data-kb-text="wireframe excalidraw foundations sample flow">
+                  <h3>Sketch a buildable flow that carries intent</h3>
+                  <dl><dt>Time</dt><dd>~20 min</dd><dt>Artefact</dt><dd>Sample .excalidraw and mobile canvas</dd><dt>Level</dt><dd><span class="level">Foundations</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: clarity before build.</p>
+                  <div class="kb-card__more"><p>Prerequisite: Excalidraw and the Freya rules, per the page.</p><p><a href="toolkits/wireframe-with-excalidraw.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/wireframe-with-excalidraw/sample-flow.excalidraw" download data-download data-label="Download sample">Download sample</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="1" data-track="builder" data-kb-text="bmad planning workflow foundations checklist">
+                  <h3>Stand up a structured planning workflow in a repo</h3>
+                  <dl><dt>Time</dt><dd>~45 min</dd><dt>Artefact</dt><dd>Install checklist and flow diagram</dd><dt>Level</dt><dd><span class="level">Foundations</span></dd></dl>
+                  <p class="kb-card__impact">Trusted AI: agent work kept reviewable.</p>
+                  <div class="kb-card__more"><p>Prerequisite: Node 18+, a git repo, Cursor or a compatible agent IDE.</p><p><a href="toolkits/setup-bmad.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/setup-bmad/install-checklist.md" download data-download data-label="Download checklist">Download checklist</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="0" data-track="builder" data-kb-text="hermes personal stack practitioner cron">
+                  <h3>Run repo-aware automation without babysitting the CLI</h3>
+                  <dl><dt>Time</dt><dd>~30 min</dd><dt>Artefact</dt><dd>Cron snippet, stack diagram, .hermes.md template</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Builder's bench.</p>
+                  <div class="kb-card__more"><p>Prerequisite: macOS or Linux, Node 18+, a git repo.</p><p><a href="toolkits/setup-hermes-personal.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/setup-hermes-personal/cron-prompt-snippet.md" download data-download data-label="Download snippet">Download snippet</a><button type="button" data-expand>Details</button></div>
+                </article>
+                <article class="kb-card" data-kb-card data-default="0" data-track="builder" data-kb-text="curate agent skills practitioner yaml">
+                  <h3>Audit and pin a short list of agent skills</h3>
+                  <dl><dt>Time</dt><dd>~25 min</dd><dt>Artefact</dt><dd>skills-picks.yaml and audit flow</dd><dt>Level</dt><dd><span class="level">Practitioner</span></dd></dl>
+                  <p class="kb-card__impact">Builder's bench.</p>
+                  <div class="kb-card__more"><p>Prerequisite: a repo with BMAD or Hermes started; Node 18+.</p><p><a href="toolkits/curate-agent-skills.html">Open walkthrough</a></p></div>
+                  <div class="kb-card__actions"><a href="toolkits/artefacts/curate-agent-skills/skills-picks.yaml" download data-download data-label="Download yaml">Download yaml</a><button type="button" data-expand>Details</button></div>
+                </article>
+              </div>
+            </section>
           </div>
-          <p class="hero__proof mono rise delay">150,000+ paid users in a year · 800+ hours of user research</p>
         </div>
-        <p class="hero__scroll">Scroll ↓</p>
-      </section>
+      </div>
 
       <div class="page-cover">
         <section class="about" id="about" aria-labelledby="about-title">
@@ -110,7 +244,7 @@
             <div class="about__story">
               <p class="eyebrow">About</p>
               <h2 id="about-title">Teacher first. Then scale. Then stakes.</h2>
-              <p>I turn research into what ships — framing, evidence in the room, and specs product and engineering can act on.</p>
+              <p>I turn research into what ships — framing, evidence in the room, and specs product and engineering can act on. The thread runs from ScrapLabs and Teach For India classrooms to enterprise AI, with social good at the core: learners and field workers should be better off, and the work should show how I would know.</p>
               <p class="muted">Client work across the US, Mexico, Canada, Australia, Brazil, and the UK. The 8-country figure further down is the BYJU’S math programme, a different count.</p>
               <ul class="visually-hidden">
                 <li>India, origin of the work</li>
@@ -198,20 +332,16 @@
           </div>
         </section>
 
-        <section class="tools" id="tools" aria-labelledby="tools-title">
+        <section class="impact-thread" id="impact" aria-labelledby="impact-title">
           <div class="wrap">
-            <p class="eyebrow">Knowledge bank</p>
-            <h2 id="tools-title">Eight tools from the cases.</h2>
-            <div class="tools__list">
-              <details id="tool-trust"><summary>Trust-calibration checklist <span>HP field service</span></summary><p>Before a technician acts: is the output live, partial, or offline? Can a person override it without penalty? Will the part be on the truck if they commit?</p><p><a href="case-studies/hp-field-service-ai.html">Open the HP case</a></p></details>
-              <details id="tool-earn"><summary>Earn-and-spend test <span>BYJU’S FutureSchool</span></summary><p>Before a rewards shop gets another screen: can a learner say how a point is earned, name one place it is spent, and see one balance rather than two stories?</p><p><a href="case-studies/points-marketplace-foundational.html">Open the loyalty case</a></p></details>
-              <details id="tool-beats"><summary>Beat map <span>Stryker</span></summary><p>Before another screen is added to a visit: name the beats from arrive to close, put each fact on the beat where someone acts, and refuse a second thread for the same part.</p><p><a href="case-studies/stryker-field-logistics.html">Open the Stryker case</a></p></details>
-              <details id="tool-outcomes"><summary>Outcome mapper <span>Teach For India</span></summary><p>Before a learning programme calls itself a success: whose path is supposed to change, what would you count in one year, and what would falsify the story?</p><p><a href="#about">See the classroom chapter</a></p></details>
-              <details id="tool-parts"><summary>Parts-before-dispatch check <span>HP field service</span></summary><p>The visit is wasted if the part is wrong. Does the diagnosis name a part, does the technician confirm before reserve, and what happens when the model is offline?</p><p><a href="case-studies/hp-field-service-ai.html">See the parts recommendation</a></p></details>
-              <details id="tool-triage"><summary>Submission triage <span>Moody’s</span></summary><p>An underwriter should not spend four days on a file that can be returned. What is incomplete, what can be auto-rejected with a reason, and what must a person still sign?</p><p><a href="cv/pdf/Chandan_Sharma_CV.pdf">The figure is on the CV (PDF)</a></p></details>
-              <details id="tool-referral"><summary>Referral loop <span>Create with Math</span></summary><p>From one test user to a launch cohort. Who is the first person, recruited by hand? What do they pass on, and when does the loop stop being the product?</p><p><a href="#about">Create with Math, on About</a></p></details>
-              <details id="tool-rollout"><summary>Rollout sequencer <span>Stryker</span></summary><p>A hospital network does not go live all at once. Which role goes first, which access, then which geography, and what content has to be local before the next ring?</p><p><a href="case-studies/stryker-field-logistics.html">Open the Stryker case</a></p></details>
-            </div>
+            <p class="eyebrow">Impact thread</p>
+            <h2 id="impact-title">Who is better off, and how I would know.</h2>
+            <ol>
+              <li><strong>Learners in education.</strong> ScrapLabs grew partner schools from 18 to 80+. Teach For India is where I learned that if you can explain it to a five-year-old, it is effective design. Create with Math went from 0 to 150,000+ paying users in a year.</li>
+              <li><strong>Trusted AI in enterprise.</strong> HP field technicians need live, partial, and offline states with a safe override. Stryker reps need one visit thread instead of calls and spreadsheets.</li>
+              <li><strong>AI for social good.</strong> The education work is evidenced today. Building AI for social good is the direction from here: name who benefits, who could be harmed, and how you would know, before the feature ships.</li>
+            </ol>
+            <p><a href="#tools">Open the knowledge bank</a></p>
           </div>
         </section>
 
@@ -635,6 +765,7 @@
   }
   </script>
   <script src="assets/g/site.9a0e2619.js" defer></script>
+  <script src="assets/g/matrix.js" defer></script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>

@@ -37,6 +37,11 @@
   function bootLoader(done) {
     var loader = $("#loader");
     var home = document.body.getAttribute("data-page") === "home";
+    document.documentElement.classList.add("is-hero-in");
+    if (loader) { loader.hidden = true; loader.setAttribute("aria-hidden", "true"); }
+    markSeen();
+    done();
+    return;
     if (!loader || !home || reduce) {
       document.documentElement.classList.add("is-hero-in");
       done();
@@ -1167,6 +1172,7 @@
     if (home && desktopMotion && !window.gsap) {
       ready = loadScript("/assets/g/vendor-gsap-3.12.7.min.js")
         .then(function () { return loadScript("/assets/g/vendor-scrolltrigger-3.12.7.min.js"); })
+        .then(function () { return loadScript("/assets/g/vendor-flip-3.12.7.min.js"); })
         .then(function () { return loadScript("/assets/g/vendor-lenis-1.1.18.min.js"); });
     } else if (!home && desktopMotion && !window.Lenis) {
       ready = loadScript("/assets/g/vendor-lenis-1.1.18.min.js");

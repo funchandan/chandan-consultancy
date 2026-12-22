@@ -1,34 +1,102 @@
 {
   "rule": "Every visible number traces to the HHL Leipzig CV or a case study on cursor/ux-portfolio-revamp-step3-48d0. No phone number, no Mira demo, no testimonials.",
   "figures": [
-    {"figure": "2015 – Present", "where": "Stats strip, odometer", "source": "CV: ScrapLabs 2015–2017 through Birlasoft 2022–present"},
-    {"figure": "150,000+ paid users in a year", "where": "Hero proof, stats, odometer, timeline, audience", "source": "CV: Create with Math, WhiteHat Jr"},
-    {"figure": "800+ hours of user research", "where": "Hero proof, stats, capabilities, odometer", "source": "CV skills line"},
-    {"figure": "8 countries", "where": "Stats, timeline, FAQ", "source": "CV: BYJU’S Future School math programme"},
-    {"figure": "18 to 80+ partner schools, 4×+", "where": "Timeline", "source": "CV: ScrapLabs"},
-    {"figure": "+4.1 years of reading growth", "where": "Timeline", "source": "CV: Teach For India, Grade 8"},
-    {"figure": "about 4 days to under 1 day", "where": "Timeline, Moody’s", "source": "CV: Moody’s new-to-bound submission time"},
-    {"figure": "15+ person team", "where": "Capabilities", "source": "CV: Stryker experience workstream"},
-    {"figure": "8-person insights team", "where": "Capabilities", "source": "CV: BYJU’S Future School"},
-    {"figure": "4 of about 12 RFPs", "where": "Capabilities", "source": "CV: won 4 of ~12 RFPs"},
-    {"figure": "1–2 visits and 3–4 days", "where": "Selected work, HP case, quiz", "source": "CV: Hewlett Packard"},
-    {"figure": "−4 taps, 3 AI states, 12 field sessions, 8 weeks", "where": "HP case and selected work", "source": "Case study hp-field-service-ai"},
-    {"figure": "2→1 currencies, 15 sessions, 3 journey stages, 8 weeks", "where": "BYJU case and selected work", "source": "Case study points-marketplace-foundational"},
-    {"figure": "10 lifecycle beats, 1 mobile thread, directional ops-call drop, 8 weeks", "where": "Stryker case and selected work", "source": "Case study stryker-field-logistics. Ops-call line is directional, client metrics private."},
-    {"figure": "3× Ironman, Indore Open", "where": "About aside", "source": "CV additional"},
-    {"figure": "Client countries: US, Mexico, Canada, Australia, Brazil, UK", "where": "Globe, numbers, FAQ, footer", "source": "CV international line. Not counted as the 8-country math programme."}
+    {
+      "figure": "23M+ learners",
+      "where": "Hero proof cell",
+      "source": "BYJU'S loyalty platform scale, labelled as platform scale, not a personal result."
+    },
+    {
+      "figure": "2015 \u2013 Present",
+      "where": "Stats strip, odometer",
+      "source": "CV: ScrapLabs 2015\u20132017 through Birlasoft 2022\u2013present"
+    },
+    {
+      "figure": "150,000+ paid users in a year",
+      "where": "Hero proof, stats, odometer, timeline, audience",
+      "source": "CV: Create with Math, WhiteHat Jr"
+    },
+    {
+      "figure": "800+ hours of user research",
+      "where": "Hero proof, stats, capabilities, odometer",
+      "source": "CV skills line"
+    },
+    {
+      "figure": "8 countries",
+      "where": "Stats, timeline, FAQ",
+      "source": "CV: BYJU\u2019S Future School math programme"
+    },
+    {
+      "figure": "18 to 80+ partner schools, 4\u00d7+",
+      "where": "Timeline",
+      "source": "CV: ScrapLabs"
+    },
+    {
+      "figure": "+4.1 years of reading growth",
+      "where": "Timeline",
+      "source": "CV: Teach For India, Grade 8"
+    },
+    {
+      "figure": "about 4 days to under 1 day",
+      "where": "Timeline, Moody\u2019s",
+      "source": "CV: Moody\u2019s new-to-bound submission time"
+    },
+    {
+      "figure": "15+ person team",
+      "where": "Capabilities",
+      "source": "CV: Stryker experience workstream"
+    },
+    {
+      "figure": "8-person insights team",
+      "where": "Capabilities",
+      "source": "CV: BYJU\u2019S Future School"
+    },
+    {
+      "figure": "4 of about 12 RFPs",
+      "where": "Capabilities",
+      "source": "CV: won 4 of ~12 RFPs"
+    },
+    {
+      "figure": "1\u20132 visits and 3\u20134 days",
+      "where": "Selected work, HP case, quiz",
+      "source": "CV: Hewlett Packard"
+    },
+    {
+      "figure": "\u22124 taps, 3 AI states, 12 field sessions, 8 weeks",
+      "where": "HP case and selected work",
+      "source": "Case study hp-field-service-ai"
+    },
+    {
+      "figure": "2\u21921 currencies, 15 sessions, 3 journey stages, 8 weeks",
+      "where": "BYJU case and selected work",
+      "source": "Case study points-marketplace-foundational"
+    },
+    {
+      "figure": "10 lifecycle beats, 1 mobile thread, directional ops-call drop, 8 weeks",
+      "where": "Stryker case and selected work",
+      "source": "Case study stryker-field-logistics. Ops-call line is directional, client metrics private."
+    },
+    {
+      "figure": "3\u00d7 Ironman, Indore Open",
+      "where": "About aside",
+      "source": "CV additional"
+    },
+    {
+      "figure": "Client countries: US, Mexico, Canada, Australia, Brazil, UK",
+      "where": "Globe, numbers, FAQ, footer",
+      "source": "CV international line. Not counted as the 8-country math programme."
+    }
   ],
   "withheld": [
     "Phone number",
     "Mira voice demo",
     "Spencer W., Prachi, and Co-worker testimonials",
-    "Lumenhaus 6.2×",
-    "23M+ learners",
+    "Lumenhaus 6.2\u00d7",
     "30+ component design system",
     "Years-of-experience count",
     "Total project count",
     "Days counter",
-    "Moody’s as a selected-work row",
+    "Moody\u2019s as a selected-work row",
     "Company logo images"
   ]
 }
