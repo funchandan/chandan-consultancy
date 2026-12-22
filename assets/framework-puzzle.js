@@ -558,7 +558,7 @@
       if (explored.length > 0) {
         subject += " — explored: " + explored.join(", ");
       }
-      return "mailto:hello@example.com?subject=" + encodeURIComponent(subject);
+      return "mailto:chandan004sharma@gmail.com?subject=" + encodeURIComponent(subject);
     }
 
     function labelIndex(label) {

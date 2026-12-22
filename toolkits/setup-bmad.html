@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-page="case" data-methodology-funnel-variant="v1">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stand up a structured planning workflow in a repo | Chandan Sharma</title>
+  <meta name="description" content="Stand up a structured planning workflow and get the next recommended step." />
+  <link rel="canonical" href="https://chandandesigns.vercel.app/toolkits/setup-bmad.html" />
+  <meta property="og:title" content="Stand up a structured planning workflow in a repo | Chandan Sharma" />
+  <meta property="og:image" content="https://chandandesigns.vercel.app/assets/g/media/og.jpg" />
+  <link rel="icon" href="../assets/g/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/g/site.a7ed5558.css" />
+  <link rel="stylesheet" href="../assets/g/toolkit.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="tk" data-page="case">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" data-state="compact">
+    <a class="nav__brand" href="../index.html">Chandan Sharma</a>
+    <ul class="nav__links">
+      <li><a href="../index.html#work">Work</a></li>
+      <li><a href="../index.html#tools">Knowledge bank</a></li>
+      <li><a href="/about">About</a></li>
+    </ul>
+    <div class="nav__actions">
+      <a href="../cv/pdf/Chandan_Sharma_CV.pdf">Download CV (PDF)</a>
+      <a class="nav__cta" href="../index.html?modal=contact">Work with me</a>
+    </div>
+  </header>
+  <main id="main" class="tk-wrap">
+    <p class="kicker"><a href="../toolkits.html">Knowledge bank</a> · Foundations</p>
+    <h1>Stand up a structured planning workflow in a repo</h1>
+    <p>You will be able to: Stand up a structured planning workflow and get the next recommended step.</p>
+    <div class="tk-meta">
+      <p><strong>Prerequisite.</strong> Node 18+, a git repo, Cursor or a compatible agent IDE.</p>
+      <p><strong>Time.</strong> ~45 min</p>
+      <p><strong>You take away.</strong> Install checklist and flow diagram</p>
+      <p><strong>Why it matters.</strong> Agent work stays reviewable when planning artefacts have a home.</p>
+      <p><strong>Who is better off.</strong> Trusted AI: agent work kept reviewable.</p>
+    </div>
+    <p><a class="btn" href="artefacts/setup-bmad/install-checklist.md" download>Download checklist</a></p>
+    <p>Flow: <a href="artefacts/setup-bmad/bmad-agent-flow.svg">bmad-agent-flow.svg</a>. Upstream: <a href="https://github.com/bmad-code-org/BMAD-METHOD" rel="noopener noreferrer">BMAD-METHOD</a>.</p>
+    <h2>Walkthrough</h2>
+    <ol class="steps">
+      <li id="step-1"><strong>Install BMAD Method.</strong> <span class="kicker">15 min</span><p><pre>cd /path/to/your/repo
+npx bmad-method install</pre></p><p>Expected: _bmad/ is created.</p><p>If it fails: Use Node 18+.</p></li>
+<li id="step-2"><strong>Verify config.</strong> <span class="kicker">5 min</span><p><pre>cat _bmad/bmm/config.yaml</pre></p><p>Expected: planning_artifacts points at your output folder.</p><p>If it fails: Paths should use {project-root} tokens.</p></li>
+<li id="step-3"><strong>Install skills if needed.</strong> <span class="kicker">10 min</span><p><pre>npx skills add bmad-code-org/BMAD-METHOD --all --full-depth -y</pre></p><p>Expected: Skills are visible to the IDE.</p><p>If it fails: Confirm the skills directory exists.</p></li>
+<li id="step-4"><strong>Ask for the next step.</strong> <span class="kicker">5 min</span><p>Invoke bmad-help, or ask what to do next.</p><p>Expected: A recommended next skill.</p><p>If it fails: State which artefacts already exist.</p></li>
+<li id="step-5"><strong>Write the first planning slice.</strong> <span class="kicker">10 min</span><p>Run a PRD or product brief skill.</p><p>Expected: A file under the planning output folder.</p><p>If it fails: If scope creeps, correct course instead of editing by hand.</p></li>
+    </ol>
+    <section class="check" id="self-check">
+      <h2>Self-check</h2>
+      <ol>
+        <li><strong>Can you name the next step from the files on disk?</strong> If not, the catalog is not wired.</li>
+<li><strong>Is agent work reviewable without the chat?</strong> If not, the artefacts are missing.</li>
+      </ol>
+      <h2>Reflect</h2>
+      <p>Where would you use this on your own work this week?</p>
+      <p>Trusted AI: agent work kept reviewable.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>A decision worth a second opinion.</h2>
+      <ul class="footer__links">
+        <li><a href="mailto:chandan004sharma@gmail.com">chandan004sharma@gmail.com</a></li>
+        <li><a href="../cv/pdf/Chandan_Sharma_CV.pdf">Download CV (PDF)</a></li>
+        <li><a href="../toolkits.html">All walkthroughs</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/g/site.9a0e2619.js" defer></script>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+</body>
+</html>
+

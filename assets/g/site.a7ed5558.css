@@ -1,54 +1,54 @@
 /* Chandan Sharma — greenfield portfolio. Surfaces set their own ink. */
 
 @font-face {
-  font-family: "Instrument Sans";
-  src: url("fonts/instrument-sans-400.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("fonts/inter-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Instrument Sans";
-  src: url("fonts/instrument-sans-500.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("fonts/inter-500.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Instrument Sans";
-  src: url("fonts/instrument-sans-600.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/ibm-plex-mono-400.woff2") format("woff2");
+  font-family: "Oxygen";
+  src: url("fonts/oxygen-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/ibm-plex-mono-500.woff2") format("woff2");
+  font-family: "Geist Mono";
+  src: url("fonts/geist-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("fonts/geist-mono-500.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 :root {
-  --night: #07080c;
+  --night: #07090C;
   --night-2: #12141b;
   --snow: #f4f1ea;
   --snow-dim: #c8c2b6;
-  --paper: #f3f1eb;
+  --paper: #F4F1EA;
   --paper-2: #e7e4dc;
-  --ink: #14161c;
+  --ink: #161A17;
   --ink-soft: #3d4450;
   --line: rgba(20, 22, 28, 0.14);
   --line-dark: rgba(244, 241, 234, 0.16);
-  --accent: #2f6fed;
-  --accent-ink: #1a46b0;
+  --accent: #3EE0A0;
+  --accent-ink: #147A58;
   --danger: #9f1239;
   --danger-bg: #fff1f2;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -58,8 +58,9 @@
   --base: 760ms;
   --gutter: 18px;
   --header: 72px;
-  --sans: "Instrument Sans", "Avenir Next", "Segoe UI", sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+  --sans: "Inter", "Avenir Next", "Segoe UI", sans-serif;
+  --display: "Oxygen", "Inter", sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SFMono-Regular", monospace;
   --shadow: 0 24px 60px rgba(7, 8, 12, 0.18);
   color-scheme: light;
 }
@@ -89,6 +90,7 @@ button, input, textarea { font: inherit; color: inherit; }
 a { color: var(--accent-ink); }
 a:hover { text-decoration-thickness: 2px; }
 p, li, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; }
 
 :focus-visible {
   outline: 3px solid var(--accent);
@@ -99,7 +101,7 @@ p, li, h1, h2, h3, h4 { overflow-wrap: anywhere; }
 .site-footer :focus-visible,
 .nav :focus-visible,
 .drawer :focus-visible {
-  outline-color: #d6e2ff;
+  outline-color: #3EE0A0;
 }
 
 .skip {
@@ -208,7 +210,7 @@ h3 { font-size: 1.35rem; letter-spacing: -0.03em; margin: 0; }
   cursor: pointer;
   line-height: 1.1;
 }
-.btn { background: var(--accent); color: #fff; }
+.btn { background: var(--accent); color: #07090C; }
 .btn:hover { background: #274fce; color: #fff; }
 .btn-ghost {
   background: transparent;
@@ -277,7 +279,7 @@ h3 { font-size: 1.35rem; letter-spacing: -0.03em; margin: 0; }
   color: var(--snow);
   cursor: pointer;
 }
-.nav__cta { background: var(--accent); color: #fff; border-color: transparent; }
+.nav__cta { background: var(--accent); color: #07090C; border-color: transparent; }
 @media (max-width: 810px) {
   .nav {
     top: 0;

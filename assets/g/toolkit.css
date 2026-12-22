@@ -1,0 +1,11 @@
+/* Paper walkthroughs for the Knowledge Bank. */
+.tk { background: var(--paper, #F4F1EA); color: var(--ink, #161A17); }
+.tk-wrap { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 108px 0 64px; }
+.tk h1 { font-family: var(--display, Oxygen, sans-serif); font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.02em; }
+.tk .kicker { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: #3d4450; }
+.tk-meta { display: grid; gap: 8px; padding: 16px; border: 1px solid rgba(22,26,23,.14); border-radius: 12px; background: #fff; }
+.tk-meta p { margin: 0; }
+.tk ol.steps { padding-left: 1.2rem; display: grid; gap: 18px; }
+.tk pre { overflow: auto; background: #121820; color: #E8EEE9; padding: 12px; border-radius: 8px; font-family: var(--mono); font-size: 13px; }
+.tk .check { border-top: 1px solid rgba(22,26,23,.14); margin-top: 32px; padding-top: 16px; }
+.tk .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #3EE0A0; color: #07090C; text-decoration: none; }
